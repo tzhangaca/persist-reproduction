@@ -1,0 +1,4 @@
+entity_id,total_eligible_exposure,n_is_by_final_stratum,prob_zero_i,prob_one_i,prob_repeat_i,probability_sum
+A,5,"{""L3:calendar_day::2026-01-01"":2,""L3:calendar_day::2026-01-02"":2,""L3:calendar_day::2026-01-03"":1}",0.10666666666666669,0.3377777777777778,0.5555555555555556,1.0
+B,6,"{""L3:calendar_day::2026-01-01"":2,""L3:calendar_day::2026-01-02"":1,""L3:calendar_day::2026-01-03"":3}",0.05333333333333334,0.2577777777777778,0.6888888888888889,1.0
+C,7,"{""L3:calendar_day::2026-01-01"":2,""L3:calendar_day::2026-01-02"":3,""L3:calendar_day::2026-01-03"":2}",0.03200000000000001,0.18133333333333335,0.7866666666666666,1.0

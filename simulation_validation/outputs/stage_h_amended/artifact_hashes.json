@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "simulation_validation/outputs/stage_h_amended/stage_h_amendment.json": "f2e8037b0951175d46e47323a58992aaf63022f525e72000cf12ca491cd6a489",
+    "simulation_validation/outputs/stage_h_amended/stage_h_checkpoint.jsonl": "c815c023af54b4986bf15bf0ce7ac964ef6f15dc43d32373573bb1545676eb44",
+    "simulation_validation/outputs/stage_h_amended/stage_h_common_grid_comparison.csv": "e7c8e530c2e4319e982c7f7d61245390625033ee69fb8e4839a4c4ee920e9f41",
+    "simulation_validation/outputs/stage_h_amended/stage_h_granularity_slopes.csv": "29707311c2f11ccfe36c56e42ff87c599a4f32acc46e6d52dd90edc39e10520c",
+    "simulation_validation/outputs/stage_h_amended/stage_h_paired_contrasts.csv": "09edbeb3567febf46bef89b1ac8a9fa44cde31981bf0a482c2485c100efa205b",
+    "simulation_validation/outputs/stage_h_amended/stage_h_paired_replicates.csv": "74601ec9329ff485b4b035a2198caecac9417eb228c8d780f1f6de2254716921",
+    "simulation_validation/outputs/stage_h_amended/stage_h_replicates.csv": "3ed882e442c3edda8636b78a93138269715ef92bbda3ee241d02d383c4622ab9",
+    "simulation_validation/outputs/stage_h_amended/stage_h_results.json": "1e3370edf96dd7766e74007310ff4b00425795230e21f66d345e425806f59110",
+    "simulation_validation/outputs/stage_h_amended/stage_h_summary.csv": "78eaf04524c1241eabcc681ff63011e91a32736381e56b284523c95c5050eaba",
+    "simulation_validation/outputs/stage_h_amended/test_output.txt": "7bfc43d618afe7a238bfc4ed8e99c59cd2d5d9078efe6e7c0637bc850b17cc98"
+  },
+  "test_output_included": true
+}

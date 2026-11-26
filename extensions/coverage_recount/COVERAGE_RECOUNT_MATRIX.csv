@@ -1,0 +1,11 @@
+dataset,bucket,manuscript_printed,manuscript_implied,impl_A_frozen_semantics,impl_B_streamed,status,v3_status_before,counted_cell_in_v3
+sparkov,total_all_audit_entities,910,,910,910,RAW_RECOMPUTED_MATCH,MANUSCRIPT_ONLY (v3),True
+sparkov,n_2_4,0,,0,0,RAW_RECOMPUTED_MATCH,AGGREGATE_UPSTREAM_MATCH (v3),True
+sparkov,n_5_19,0,,0,0,RAW_RECOMPUTED_MATCH,AGGREGATE_UPSTREAM_MATCH (v3),True
+sparkov,n_20_plus,908,,908,908,RAW_RECOMPUTED_MATCH,AGGREGATE_UPSTREAM_MATCH (v3),True
+sparkov,n_0_1,,2,2,2,RAW_RECOMPUTED_MATCH,reconciliation only,False
+ibm,total_all_audit_entities,5008,,5008,5008,RAW_RECOMPUTED_MATCH,MANUSCRIPT_ONLY (v3),True
+ibm,n_2_4,102,,102,102,RAW_RECOMPUTED_MATCH,MANUSCRIPT_ONLY (v3),True
+ibm,n_5_19,1442,,1442,1442,RAW_RECOMPUTED_MATCH,MANUSCRIPT_ONLY (v3),True
+ibm,n_20_plus,3439,,3439,3439,RAW_RECOMPUTED_MATCH,MANUSCRIPT_ONLY (v3),True
+ibm,n_0_1,,25,25,25,RAW_RECOMPUTED_MATCH,reconciliation only,False

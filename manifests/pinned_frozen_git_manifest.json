@@ -1,0 +1,318 @@
+{
+  "status": "READY_CODE_ONLY_REVIEW_REQUIRED",
+  "source": "PINNED_GIT_COMMIT",
+  "commit": "775286696ce0523555a9c996d5f51843df78ff07",
+  "tree": "48a0555c674bbd7b55e6adc6e8e805e0febb4be8",
+  "prior_staged_sources": {
+    "match_count": 23,
+    "mismatch_files": [
+      "src/fp_persistence/__init__.py"
+    ],
+    "not_in_commit": []
+  },
+  "included_files": 58,
+  "excluded_other_tracked_files": 17,
+  "warnings": [
+    {
+      "issue": "pinned_commit_disagrees_with_staged_source_bytes",
+      "files": [
+        "src/fp_persistence/__init__.py"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "size": 2071,
+      "sha256": "e8325b3fa18d01588a4250569b91e24853a32c9dc988218392e44953f174311f"
+    },
+    {
+      "path": "configs/implementation_manifest.yaml",
+      "size": 17184,
+      "sha256": "126b2cfffcf12f1aba9371da1d0c94fb4fcdad0c4c66b4b6d235accd66ea2a06"
+    },
+    {
+      "path": "configs/runtime_lock.json",
+      "size": 1193,
+      "sha256": "3ee3fbb16132ddfb415a1302058c77b35b4946a6a62bc47aab6ae126905f1235"
+    },
+    {
+      "path": "configs/v4_cross_family.yaml",
+      "size": 3633,
+      "sha256": "984072927319f510e358eb0fea66687014152bb0d32dcba06a1dc1c2aca22d5a"
+    },
+    {
+      "path": "pyproject.toml",
+      "size": 589,
+      "sha256": "6a3510ea16ad5e3a28418fcb8ebcbb251c22007cb238c0c80b24cf034a881551"
+    },
+    {
+      "path": "scripts/audit_confirmation_readiness.py",
+      "size": 1939,
+      "sha256": "9b380d276f79ecaecf1dde0c860e73fb1b634dfb4a4d9875b16d8c8034a14162"
+    },
+    {
+      "path": "scripts/audit_v4_readiness.py",
+      "size": 380,
+      "sha256": "81d395dc0dffdbee30cce4f0f7650e8e60be89f54e0fe8103bcb747e0f0d4238"
+    },
+    {
+      "path": "scripts/generate_fdh_confirmation.py",
+      "size": 1167,
+      "sha256": "8b4e69ae849ebe15697bbdd09f6725185b379c82840baf19da93e1e24deff928"
+    },
+    {
+      "path": "scripts/inspect_schema.py",
+      "size": 4559,
+      "sha256": "ce5f2aee2e6a02c89ed9754da423580044e93b9aaf1434e8d96de01ab9487b8f"
+    },
+    {
+      "path": "scripts/run_confirmation.py",
+      "size": 3045,
+      "sha256": "dfffb367c8eaae30ebf3a4ce1248392948b15b37ce22319c547534c03b9b1022"
+    },
+    {
+      "path": "scripts/validate_manifest.py",
+      "size": 878,
+      "sha256": "46b471f8390bdaa24785bdacb122ad4fb7f26ee3b8a084846dce6b18e56a7b33"
+    },
+    {
+      "path": "scripts/verify_preregistration_hash.py",
+      "size": 622,
+      "sha256": "aac6824b87c60ce3b17762777a734d63008d827cdefa82d198572573611b2ad3"
+    },
+    {
+      "path": "src/fp_persistence/__init__.py",
+      "size": 2518,
+      "sha256": "81e194137d409340f34f090b14c81cc8579a2e879db178ad194eb2a77ed8f435"
+    },
+    {
+      "path": "src/fp_persistence/audit_api.py",
+      "size": 6004,
+      "sha256": "f9ba2ce05fcf2c38fc0816a7f847edd18e2f425156c12064829828fa990953d6"
+    },
+    {
+      "path": "src/fp_persistence/bootstrap.py",
+      "size": 1801,
+      "sha256": "5a13169d88c580b2e78969b6e65af3064401624cd76bca8aa8bcaed7a4b3a919"
+    },
+    {
+      "path": "src/fp_persistence/config.py",
+      "size": 517,
+      "sha256": "1c6cac6c0af3102e302f7ef232c39000b6b4378cc0e47dd3b272b85b1f004a8a"
+    },
+    {
+      "path": "src/fp_persistence/confirmation.py",
+      "size": 39603,
+      "sha256": "5b99a46b8becf1d638308955732a2dcd153fd257ffb63d21be8990b0df8f2df7"
+    },
+    {
+      "path": "src/fp_persistence/datasets/__init__.py",
+      "size": 831,
+      "sha256": "a9405e5d0f1f1f5d4bea6f4a1c90456d6ebf2aada761ece9f09b3c528767cc7f"
+    },
+    {
+      "path": "src/fp_persistence/datasets/base.py",
+      "size": 3378,
+      "sha256": "b4413d20cd87902ada14139c96ed772d40813eccf710a202325c6e1c148925a5"
+    },
+    {
+      "path": "src/fp_persistence/datasets/fdh.py",
+      "size": 842,
+      "sha256": "9e29e6f211d0a1ac368f4d2283f456f1513633db14a992c2af96108f3a84e80e"
+    },
+    {
+      "path": "src/fp_persistence/datasets/ibm.py",
+      "size": 5258,
+      "sha256": "b1021e38cd11e5c11fdfd119239e32f7dd71f67108a99c5f8c58f0fa4bb5e604"
+    },
+    {
+      "path": "src/fp_persistence/datasets/sparkov.py",
+      "size": 1798,
+      "sha256": "b37d915a448d5e8ad505be0de10072416ac9096b28a9e089d24b350239350b1b"
+    },
+    {
+      "path": "src/fp_persistence/diagnostics.py",
+      "size": 690,
+      "sha256": "0b6f2659ebe083f53d394f8e092e23788b7d6de4826360a4871b370738382c9b"
+    },
+    {
+      "path": "src/fp_persistence/equivalence.py",
+      "size": 1293,
+      "sha256": "10096b2df2d2a3d00885cf95d06acdff01478e752e94a2bb8ed29b7624c24f63"
+    },
+    {
+      "path": "src/fp_persistence/execution_audit.py",
+      "size": 12428,
+      "sha256": "36e29cadd49248e83876223409271cc74d7380e1e674ab7f8a62a46615f20687"
+    },
+    {
+      "path": "src/fp_persistence/fdh_generation.py",
+      "size": 12378,
+      "sha256": "4a42bb3baf626f69aef23381895e1a50fe112b9f7d4f03a2e3936a9187306f53"
+    },
+    {
+      "path": "src/fp_persistence/feature_stability.py",
+      "size": 10343,
+      "sha256": "e5a3e89e5f51854401cc50aebb5dc50fc1a1e2b30d6d0479444e30733d22a35d"
+    },
+    {
+      "path": "src/fp_persistence/features.py",
+      "size": 7419,
+      "sha256": "09745a2d12035dfe8e43f4ad685748e4d9ae4afdd2b980552b001be829c86ccf"
+    },
+    {
+      "path": "src/fp_persistence/model_registry.py",
+      "size": 13873,
+      "sha256": "686ac148adb560116a0c780710021bae24be6f40248c0811dd5e0a1011cbbbb6"
+    },
+    {
+      "path": "src/fp_persistence/null_reference.py",
+      "size": 5465,
+      "sha256": "14396ed587d639925c34a9fa142c40ca97c32b68210d2d29fefb203c67d82599"
+    },
+    {
+      "path": "src/fp_persistence/operating_point.py",
+      "size": 1582,
+      "sha256": "a84f7a842906a7c29eed83c800aa98b2a505b59a18377a2bf65895d204c944a6"
+    },
+    {
+      "path": "src/fp_persistence/persistence.py",
+      "size": 1375,
+      "sha256": "eca636c80d12450ba8079df66f4990ffecc2aca2ada7b0028bc5b86c0fb77aaa"
+    },
+    {
+      "path": "src/fp_persistence/preprocessing.py",
+      "size": 2972,
+      "sha256": "f7dbfc2ceb2543ebf042f660f3c4b486ffa0d9bd9b36a582d8af137f85750f8d"
+    },
+    {
+      "path": "src/fp_persistence/schema.py",
+      "size": 1289,
+      "sha256": "26a64ba5cc39f519f32d597be1cd1ab8d4b582d72c382d6a75ce0f82c12507f7"
+    },
+    {
+      "path": "src/fp_persistence/temporal.py",
+      "size": 1032,
+      "sha256": "8a432837b98579054e3710c1f03e0a48c979050fa793137380dfe28e48dc99bc"
+    },
+    {
+      "path": "src/fp_persistence/v4_audit.py",
+      "size": 6982,
+      "sha256": "4daf3d81e3fb86d85830e5c014f586a9889064765044342761fb25e5fbe6bb9a"
+    },
+    {
+      "path": "src/fp_persistence/validation.py",
+      "size": 25235,
+      "sha256": "ac0f5e9eacab2c21d615832791600e223bc76f0e01c679a49ddcda2bf03b0b0d"
+    },
+    {
+      "path": "tests/test_audit_api.py",
+      "size": 1437,
+      "sha256": "7ea668e37a02605012b17c6da78c64a8c751bc5b4e5a716baa0207add8476442"
+    },
+    {
+      "path": "tests/test_bootstrap.py",
+      "size": 1281,
+      "sha256": "797cb082629008d5c65b5ac75b5cc5fda80f6c33387edea74b7a6a771e59b043"
+    },
+    {
+      "path": "tests/test_confirmation_runner.py",
+      "size": 11314,
+      "sha256": "e7a7a491ce178ce0324024605f608ec15f47ce33450d780d0b6bb67e68a3df03"
+    },
+    {
+      "path": "tests/test_dataset_core_rules.py",
+      "size": 6439,
+      "sha256": "3eefb66766409a43e28c066b5f2428d27a3c718236c6928788309d1cf20cb99c"
+    },
+    {
+      "path": "tests/test_diagnostics.py",
+      "size": 356,
+      "sha256": "b1bcc0baaf8f7a341d774d758a35b76b2e03ced7767e6e6a4bcc235166923fdb"
+    },
+    {
+      "path": "tests/test_equivalence.py",
+      "size": 2228,
+      "sha256": "c95023aa7ae5cbf9aecba812024c8d13f582f343e05da826d2155e10acaf5868"
+    },
+    {
+      "path": "tests/test_execution_audit.py",
+      "size": 687,
+      "sha256": "d8ae822963ab69a28bdeb4e73ff00c1b0df11ee6913bcd6b59ba4e4de13f2a8d"
+    },
+    {
+      "path": "tests/test_fdh_generation.py",
+      "size": 6683,
+      "sha256": "21ed9f0f6dcd7e7b3bbdf063d02ee1dd47d713c732d3c8389428497efaf83b05"
+    },
+    {
+      "path": "tests/test_feature_stability.py",
+      "size": 6134,
+      "sha256": "40e4b9acf24df77706a06fa41bf3bd993700439fbec8b6c382ff3bf9a6e1378a"
+    },
+    {
+      "path": "tests/test_features.py",
+      "size": 4702,
+      "sha256": "a2fd1bca5b9bd89424c8c3a5474237e5934a804a924c8a707dd3579966a02e70"
+    },
+    {
+      "path": "tests/test_manifest_validation.py",
+      "size": 3326,
+      "sha256": "b0ef71c4e8dbaa12d16a6ab2c5e61ddcd52c91d3dc94169a95ce066fdb03fa8c"
+    },
+    {
+      "path": "tests/test_model_registry.py",
+      "size": 5846,
+      "sha256": "3423a626667b796be40d0c8d9d654d7dcd296eef4657679600f0089bfbabc8f6"
+    },
+    {
+      "path": "tests/test_no_leakage.py",
+      "size": 653,
+      "sha256": "a6f0f8246c8b6ce3a256ab90ee9bbfb3623f93a257e12ee6408e57290e66a7ab"
+    },
+    {
+      "path": "tests/test_null_reference.py",
+      "size": 3827,
+      "sha256": "0a160952ec0614d53c40f25f043b3b4d2568243d378ce99a73d2866a426b081e"
+    },
+    {
+      "path": "tests/test_operating_point.py",
+      "size": 1668,
+      "sha256": "0ace6b6d3762acabb5934c1cdfd23d5d12e39d7107f4f922c399d857bae5295a"
+    },
+    {
+      "path": "tests/test_persistence.py",
+      "size": 900,
+      "sha256": "16a4874f3db9cdf1e101876d24fcdbd39002e9001bfab2b3d692aa4d867371df"
+    },
+    {
+      "path": "tests/test_preprocessing.py",
+      "size": 1362,
+      "sha256": "f86209a8a51f7de1fe2ba19b1ccbf3d186884b2fe578c7426b52f789374dc82f"
+    },
+    {
+      "path": "tests/test_preregistration_hash.py",
+      "size": 781,
+      "sha256": "61712ccf2b73b9507af6f6bfc77957aaddf2b154ad29f8f8fc9e33952d13a601"
+    },
+    {
+      "path": "tests/test_schema_inspection.py",
+      "size": 2263,
+      "sha256": "31e4b1d165033a598197aeee124df81ba0f8475544a9dc8c48b53837f7f346c5"
+    },
+    {
+      "path": "tests/test_temporal.py",
+      "size": 765,
+      "sha256": "64569dbfefc7f70b02341cfde86951a570e5d9364deb12a77d1dca65d631d3d7"
+    },
+    {
+      "path": "tests/test_v4_audit.py",
+      "size": 361,
+      "sha256": "e15f30baf99918105e8b35c6f889f4e3c0fe6f7a2739878fab39d06a76c4947d"
+    }
+  ],
+  "contains_raw_data": false,
+  "must_review_before_public_release": true,
+  "preregistration_frozen_v3": "NOT_INCLUDED_PENDING_HASH_RECONCILIATION"
+}

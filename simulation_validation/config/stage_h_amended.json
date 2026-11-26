@@ -1,0 +1,57 @@
+{
+  "stage": "H_AMENDED",
+  "purpose": "omitted_within_stratum_context_and_conditioning_granularity_sensitivity",
+  "post_confirmatory_method_validation": true,
+  "amendment_basis": "complete_outcome_blind_structural_feasibility_scan_of_all_frozen_formal_seeds",
+  "entity_counts": [250, 627],
+  "mechanisms": ["H0_CONTROL", "H1_OMITTED_CONTEXT"],
+  "formal_replicates_per_combination": 200,
+  "granularities_by_N_e": {
+    "250": [5, 10, 20],
+    "627": [5, 10, 20, 50]
+  },
+  "common_cross_scale_grid": [5, 10, 20],
+  "excluded_scientific_condition": {"N_e": 250, "G": 50},
+  "exposure_cycle": [5, 7, 10, 13, 19],
+  "calendar_day": "2026-04-01",
+  "six_hour_block": 0,
+  "coarse_context": "STAGE_H_CONSTANT",
+  "entity_context_mean_sd": 0.75,
+  "transaction_context_noise_sd": 1.0,
+  "score_noise_sd": 0.5,
+  "amount_transform": "numpy.exp",
+  "quantile_implementation": "numpy.quantile",
+  "quantile_method": "linear",
+  "quantile_probabilities_rule": "j/G for j=1,...,G-1",
+  "cutpoint_assignment": "numpy.searchsorted(side=right)",
+  "interval_convention": "[-inf,c1), [c1,c2), ..., [c_last,+inf); values equal to a cutpoint enter the higher bin",
+  "duplicate_cutpoint_rule": "STOP_if_unique_cutpoint_count_is_not_G_minus_1",
+  "minimum_final_stratum_size": 20,
+  "summary_variance_ddof": 1,
+  "normal_interval_multiplier": 1.96,
+  "base_seed": 202609280000,
+  "mechanism_seed_offsets": {
+    "H0_CONTROL": 0,
+    "H1_OMITTED_CONTEXT": 1000000
+  },
+  "N_e_seed_offsets": {
+    "250": 250000,
+    "627": 627000
+  },
+  "replicate_seed_derivation_rule": "dataset_seed = base_seed + mechanism_seed_offset + N_e_seed_offset + replicate_id",
+  "component_stream_codes": {
+    "entity_context_mean": 11,
+    "calibration_transaction_noise": 22,
+    "audit_transaction_noise": 33,
+    "audit_score_noise": 44
+  },
+  "component_stream_derivation_rule": "numpy.random.SeedSequence([dataset_seed, component_stream_code]) initializes one independent default_rng per component",
+  "original_stage_h_config": "simulation_validation/config/stage_h.json",
+  "frozen_feasibility_artifact": "simulation_validation/outputs/stage_h_feasibility/stage_h_structural_preflight.csv",
+  "starting_commit": "6254ff080f92e8666b00623453aa1d1b572f77a3",
+  "original_stage_h_design_commit": "a82f53c",
+  "original_stage_h_stop_commit": "46b93a1",
+  "stage_h_diagnostic_commit": "cb653be",
+  "stage_h_feasibility_commit": "6254ff080f92e8666b00623453aa1d1b572f77a3",
+  "frozen_empirical_commit": "775286696ce0523555a9c996d5f51843df78ff07"
+}

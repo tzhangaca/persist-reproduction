@@ -1,0 +1,13 @@
+family,seed,fit_s,peak_rss_gib,best_iteration,rounds_evaluated,val_prevalence,val_pr_auc,val_roc_auc,audit_pr_auc,audit_roc_auc,audit_scores_finite,unique_legit_scores,N_legit,K,tied_with_K,reverse_tiebreak_changed,shuffle_invariant,audit_score_sha256,selected_sha256,D1_fit_ok,D2_best_iteration_gt_5,D3_val_roc_ge_0.70,D4_unique_ge_1000,D5_ties_le_1pct_K,D6_shuffle_invariant,near_deterministic_flag_val_pr_ge_0.99
+LGBM-Base,101,28.0,1.9,464,514,0.009714,0.8253,0.9975,0.8233,0.9974,304803/304803,282801,301771,6035,1,0,True,92fdb514f0c0b1f2,1034c0e4aef7c33f,True,True,True,True,True,True,False
+LGBM-Base,202,26.2,1.67,334,384,0.009714,0.8208,0.9974,0.8199,0.9974,304803/304803,258043,301771,6035,1,0,True,26444993958b2c0d,9483626767afc578,True,True,True,True,True,True,False
+LGBM-Base,20260916,33.0,1.82,638,688,0.009714,0.824,0.9975,0.8212,0.9974,304803/304803,292093,301771,6035,1,0,True,5690b72bbb258c23,05da9536182a3df1,True,True,True,True,True,True,False
+LGBM-Base,303,32.5,1.6,506,556,0.009714,0.8225,0.9975,0.8214,0.9974,304803/304803,286316,301771,6035,1,0,True,5d132d43ac99cd8b,386f89050ecc86d0,True,True,True,True,True,True,False
+LogisticRegression,101,86.8,1.74,,,0.009714,0.5558,0.991,0.5601,0.9908,304803/304803,301771,301771,6035,1,0,True,56106470bdee2bbe,ab9b5d974fb8ef1c,True,n/a,True,True,True,True,False
+LogisticRegression,202,84.5,1.94,,,0.009714,0.5558,0.991,0.5601,0.9908,304803/304803,301771,301771,6035,1,0,True,3dbd14de90682b4d,f154c58e32fd1902,True,n/a,True,True,True,True,False
+LogisticRegression,20260916,85.6,2.11,,,0.009714,0.5558,0.991,0.5601,0.9908,304803/304803,301771,301771,6035,1,0,True,a3a0545b552cd15c,7b52237a428619b6,True,n/a,True,True,True,True,False
+LogisticRegression,303,83.8,1.83,,,0.009714,0.5558,0.991,0.5601,0.9908,304803/304803,301771,301771,6035,1,0,True,1c0c9cc637b910af,101eedc7bc6c92a8,True,n/a,True,True,True,True,False
+RandomForest,101,1063.7,2.11,,,0.009714,0.791,0.9963,0.794,0.9961,304803/304803,168212,301771,6035,1,0,True,02d3fd47eb2e2779,79a6461b284db426,True,n/a,True,True,True,True,False
+RandomForest,202,1083.3,2.26,,,0.009714,0.7893,0.9963,0.794,0.9962,304803/304803,165740,301771,6035,1,0,True,1ad293c646be02c9,c382541e239eae8d,True,n/a,True,True,True,True,False
+RandomForest,20260916,760.1,2.01,,,0.009714,0.7898,0.9963,0.7929,0.9961,304803/304803,173268,301771,6035,1,0,True,faf15ae9f7b6a3d2,173847fd87a3d114,True,n/a,True,True,True,True,False
+RandomForest,303,1100.7,2.01,,,0.009714,0.7907,0.9963,0.7935,0.9961,304803/304803,169074,301771,6035,1,0,True,e8e955044eb15346,67dcc123a425e523,True,n/a,True,True,True,True,False

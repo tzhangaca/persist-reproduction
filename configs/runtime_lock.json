@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "frozen_date": "2026-09-17",
+  "scientific_runtime_policy": "isolated_project_runtime",
+  "project_environment": "fp_persistence",
+  "project_interpreter": "/opt/miniconda3/envs/fp_persistence/bin/python",
+  "generator_runtime": {
+    "python": "3.10.19",
+    "numpy": "2.2.5",
+    "pandas": "2.3.3"
+  },
+  "confirmation_runtime": {
+    "python": "3.10.19",
+    "numpy": "2.2.5",
+    "pandas": "2.3.3",
+    "lightgbm": "4.6.0",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "PyYAML": "6.0.3",
+    "pytest": "9.1.1"
+  },
+  "generator_confirmation_compatibility": {
+    "python": "exact_match",
+    "numpy": "exact_match",
+    "pandas": "exact_match"
+  },
+  "aborted_compatibility_attempt": {
+    "runtime": "base Conda environment with pandas 3.0.5",
+    "classification": "execution_provenance_not_scientific_deviation",
+    "failed_before_completed_transaction_generation": true,
+    "failed_before_fraud_augmentation": true,
+    "final_artifact_created": false,
+    "temporary_residue_created": false,
+    "scientific_decisions_changed": false
+  },
+  "prohibited_project_interpreters": [
+    "/opt/miniconda3/bin/python",
+    "old fdb environment"
+  ]
+}

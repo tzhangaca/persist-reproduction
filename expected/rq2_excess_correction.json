@@ -1,0 +1,1667 @@
+{
+  "comparison_count": 30,
+  "comparisons": [
+    {
+      "comparison_index": 1,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.042902711323764,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04300478468899521,
+        "paired_excess_persistence_difference_percentage_points": 0.5213716108452964,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 1.1102230246251565e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04343381180223285,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.5213716108452963,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.042902711323764,
+          1.00753293640415
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.06921119592875313,
+        "alert_set_jaccard": 0.8705378391242266,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.47846889952153226,
+        "right": {
+          "configuration": "LGBM-Base",
+          "seed": 101
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          0.0,
+          0.964630225080386
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Base",
+        "seed": 101
+      }
+    },
+    {
+      "comparison_index": 2,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.017862838915470858,
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04300478468899521,
+        "paired_excess_persistence_difference_percentage_points": 0.17735247208931515,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 4.996003610813204e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04318341307814992,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.17735247208931465,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.2985928572870607,
+          0.6507742313205331
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.07514843087362166,
+        "alert_set_jaccard": 0.8602082675923004,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.1594896331738438,
+        "right": {
+          "configuration": "LGBM-Base",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.31645569620253156,
+          0.6329113924050622
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Base",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 3,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.03771929824561426,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04300478468899521,
+        "paired_excess_persistence_difference_percentage_points": 0.8351674641148332,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 0.0,
+        "right_null_expected_repeat_fp_proportion": 0.043381977671451355,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.8351674641148332,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.3430395365625017,
+          1.4709546013267092
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.07803223070398646,
+        "alert_set_jaccard": 0.8552321007081038,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.797448165869219,
+        "right": {
+          "configuration": "LGBM-Base",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.3053202383168874,
+          1.433235303081095
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Base",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 4,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.02503987240829314,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04343381180223285,
+        "paired_excess_persistence_difference_percentage_points": -0.3440191387559812,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 3.885780586188048e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04318341307814992,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.3440191387559816,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.8569866278159464,
+          0.1365240865818309
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.07141645462256152,
+        "alert_set_jaccard": 0.8666877770740975,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": -0.3189792663476885,
+        "right": {
+          "configuration": "LGBM-Base",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.8319467554076532,
+          0.16156395899012405
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Base",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 5,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.0051834130781497345,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04343381180223285,
+        "paired_excess_persistence_difference_percentage_points": 0.31379585326953685,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 1.1102230246251565e-16,
+        "right_null_expected_repeat_fp_proportion": 0.043381977671451355,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.31379585326953696,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.16725796737312554,
+          0.9122477795824006
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.042069550466497074,
+        "alert_set_jaccard": 0.9192576916815888,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": 0.3189792663476867,
+        "right": {
+          "configuration": "LGBM-Base",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.1620745542949758,
+          0.9174311926605503
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Base",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 6,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.019856459330143406,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04318341307814992,
+        "paired_excess_persistence_difference_percentage_points": 0.6578149920255181,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 4.440892098500626e-16,
+        "right_null_expected_repeat_fp_proportion": 0.043381977671451355,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.6578149920255185,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.17832252685406474,
+          1.2450115431008595
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 202
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.0775233248515691,
+        "alert_set_jaccard": 0.8561083123425692,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 202
+        },
+        "paired_difference_percentage_points": 0.6379585326953752,
+        "right": {
+          "configuration": "LGBM-Base",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.15846606752392134,
+          1.2251550837707161
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Base",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 7,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.030143540669855945,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04319138755980862,
+        "paired_excess_persistence_difference_percentage_points": 1.306060606060605,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 4.440892098500626e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04349282296650718,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 1.3060606060606055,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.6334163604557866,
+          2.0471200282345783
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.059881255301102665,
+        "alert_set_jaccard": 0.8870038412291933,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 1.2759170653907494,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 101
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.6032728197859307,
+          2.0169764875647225
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 101
+      }
+    },
+    {
+      "comparison_index": 8,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.02392344497607543,
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04319138755980862,
+        "paired_excess_persistence_difference_percentage_points": 0.34290271132376215,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 0.0,
+        "right_null_expected_repeat_fp_proportion": 0.043430622009569375,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.34290271132376215,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.02392344497607543,
+          0.7056471609996555
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.07158608990670057,
+        "alert_set_jaccard": 0.866392274813994,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.3189792663476867,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          0.0,
+          0.6817237160235801
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 9,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.011802232854864897,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04319138755980862,
+        "paired_excess_persistence_difference_percentage_points": 0.4666666666666659,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 3.3306690738754696e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04307336523125997,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.46666666666666556,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.011802232854864897,
+          0.9622237411711089
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.054622561492790545,
+        "alert_set_jaccard": 0.8964130609618787,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.4784688995215305,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          0.0,
+          0.9740259740259738
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 10,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.006220095693780514,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04349282296650718,
+        "paired_excess_persistence_difference_percentage_points": -0.9631578947368429,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 4.440892098500626e-16,
+        "right_null_expected_repeat_fp_proportion": 0.043430622009569375,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.9631578947368433,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -1.7142946298552706,
+          -0.30787922088231817
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.07328244274809159,
+        "alert_set_jaccard": 0.8634423897581792,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": -0.9569377990430628,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          -1.70807453416149,
+          -0.30165912518853766
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 11,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.04194577352472084,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04349282296650718,
+        "paired_excess_persistence_difference_percentage_points": -0.8393939393939391,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 6.661338147750939e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04307336523125997,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.8393939393939398,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -1.5494834619669318,
+          -0.19842807008184096
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.052586938083121315,
+        "alert_set_jaccard": 0.9000805801772764,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": -0.797448165869219,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          -1.507537688442211,
+          -0.15648229655712012
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 12,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.03572567783094033,
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.043430622009569375,
+        "paired_excess_persistence_difference_percentage_points": 0.12376395534290374,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.7755575615628914e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04307336523125997,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.12376395534290346,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.3496974203741109,
+          0.6115759644196417
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 202
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.07294317217981339,
+        "alert_set_jaccard": 0.8640316205533597,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 202
+        },
+        "paired_difference_percentage_points": 0.1594896331738438,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.31397174254317056,
+          0.647301642250582
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 13,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.03588516746411488,
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04229106858054227,
+        "paired_excess_persistence_difference_percentage_points": -0.12360446570972838,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 3.608224830031759e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04264992025518342,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.12360446570972802,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.7194589737482744,
+          0.5046718458678707
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Large",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.12926208651399496,
+        "alert_set_jaccard": 0.7710680486705723,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "left": {
+          "configuration": "LGBM-Large",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": -0.1594896331738429,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 101
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.7553441412123892,
+          0.4687866784037558
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 101
+      }
+    },
+    {
+      "comparison_index": 14,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.1566188197767146,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04229106858054227,
+        "paired_excess_persistence_difference_percentage_points": 0.4813397129186603,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.7755575615628914e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04072488038277512,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.48133971291866057,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.1566188197767146,
+          1.1154441241128545
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Large",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.1486005089058524,
+        "alert_set_jaccard": 0.741249446167479,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Large",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.6379585326953752,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.0,
+          1.2720629438895692
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 15,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.0020733652312587836,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04229106858054227,
+        "paired_excess_persistence_difference_percentage_points": 0.32105263157894615,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.220446049250313e-16,
+        "right_null_expected_repeat_fp_proportion": 0.042311802232854856,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.32105263157894637,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.33596659780870336,
+          1.0942023628911657
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Large",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.1323155216284987,
+        "alert_set_jaccard": 0.7662921348314606,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Large",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.3189792663476876,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          -0.33803996303996214,
+          1.092128997659907
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 16,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.19250398724082948,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04264992025518342,
+        "paired_excess_persistence_difference_percentage_points": 0.6049441786283887,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 1.1102230246251565e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04072488038277512,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.6049441786283886,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.19250398724082948,
+          1.3949122894818053
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Large",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.14554707379134857,
+        "alert_set_jaccard": 0.7458907152376721,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Large",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": 0.7974481658692181,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.0,
+          1.5874162767226347
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 17,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.0338118022328561,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04264992025518342,
+        "paired_excess_persistence_difference_percentage_points": 0.44465709728867453,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 1.1102230246251565e-16,
+        "right_null_expected_repeat_fp_proportion": 0.042311802232854856,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.4446570972886744,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.3512721196931733,
+          1.2756244887172117
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Large",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.12637828668363016,
+        "alert_set_jaccard": 0.7756024096385542,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Large",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": 0.4784688995215305,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          -0.3174603174603172,
+          1.3094362909500679
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 18,
+      "comparison_type": "within_configuration_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.15869218500797339,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04072488038277512,
+        "paired_excess_persistence_difference_percentage_points": -0.16028708133971414,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 5.551115123125783e-17,
+        "right_null_expected_repeat_fp_proportion": 0.042311802232854856,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.1602870813397142,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.9871587847608243,
+          0.6521946602554987
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Large",
+        "seed": 202
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.16301950805767595,
+        "alert_set_jaccard": 0.719661610268378,
+        "comparison_type": "within_configuration_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Large",
+          "seed": 202
+        },
+        "paired_difference_percentage_points": -0.3189792663476876,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          -1.1458509697687977,
+          0.49350247524752533
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 19,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.01866028708134085,
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04300478468899521,
+        "paired_excess_persistence_difference_percentage_points": -0.14082934609250186,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 1.942890293094024e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04319138755980862,
+        "sensitivity_margin_assessments": {
+          "0.5": true,
+          "0.75": true,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.14082934609250206,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.463693659203824,
+          0.01866028708134085
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.03392705682782016,
+        "alert_set_jaccard": 0.9343724364232978,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": -0.1594896331738429,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 20260916
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": true,
+          "0.75": true,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.48235394628516487,
+          0.0
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 20260916
+      }
+    },
+    {
+      "comparison_index": 20,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.005901116427432795,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04343381180223285,
+        "paired_excess_persistence_difference_percentage_points": 0.6438596491228068,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.220446049250313e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04349282296650718,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.643859649122807,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.005901116427432795,
+          1.3130906589110927
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.04631043256997458,
+        "alert_set_jaccard": 0.9114785992217899,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": 0.6379585326953743,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 101
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.0,
+          1.30718954248366
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 101
+      }
+    },
+    {
+      "comparison_index": 21,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": 0.02472089314194542,
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04318341307814992,
+        "paired_excess_persistence_difference_percentage_points": 0.024720893141945144,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.7755575615628914e-16,
+        "right_null_expected_repeat_fp_proportion": 0.043430622009569375,
+        "sensitivity_margin_assessments": {
+          "0.5": true,
+          "0.75": true,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.02472089314194542,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.02472089314194542,
+          0.02472089314194542
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 202
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.035453774385072134,
+        "alert_set_jaccard": 0.9315203145478375,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 202
+        },
+        "paired_difference_percentage_points": 0.0,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": true,
+          "0.75": true,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 22,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.030861244019138312,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.043381977671451355,
+        "paired_excess_persistence_difference_percentage_points": -0.5093301435406692,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 4.440892098500626e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04307336523125997,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.5093301435406696,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -1.0193291188132074,
+          -0.1782891796399004
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 303
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.031382527565733676,
+        "alert_set_jaccard": 0.9391447368421053,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 303
+        },
+        "paired_difference_percentage_points": -0.4784688995215314,
+        "right": {
+          "configuration": "LGBM-Small",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.9884678747940692,
+          -0.1474279356207621
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Small",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 23,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.07137161084529442,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04300478468899521,
+        "paired_excess_persistence_difference_percentage_points": 0.5665869218500812,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 4.440892098500626e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04229106858054227,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.5665869218500807,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.08735854788486375,
+          1.1031250334500076
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.07735368956743005,
+        "alert_set_jaccard": 0.8564005668398678,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.6379585326953752,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 20260916
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.15873015873015817,
+          1.174496644295302
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 20260916
+      }
+    },
+    {
+      "comparison_index": 24,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.07838915470494354,
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04343381180223285,
+        "paired_excess_persistence_difference_percentage_points": -0.07838915470494356,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.7755575615628914e-17,
+        "right_null_expected_repeat_fp_proportion": 0.04264992025518342,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.07838915470494354,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.716347687400318,
+          0.5657332285478747
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.07514843087362166,
+        "alert_set_jaccard": 0.8602082675923004,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": 0.0,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 101
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.6379585326953744,
+          0.6441223832528182
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 101
+      }
+    },
+    {
+      "comparison_index": 25,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.24585326953747988,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04318341307814992,
+        "paired_excess_persistence_difference_percentage_points": 0.8705741626794263,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 3.3306690738754696e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04072488038277512,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.8705741626794267,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.21998523977929085,
+          1.557425418987111
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 202
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.09058524173027993,
+        "alert_set_jaccard": 0.833877741483901,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 202
+        },
+        "paired_difference_percentage_points": 1.1164274322169065,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.46583850931677073,
+          1.8032786885245908
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 26,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.1070175438596499,
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.043381977671451355,
+        "paired_excess_persistence_difference_percentage_points": 0.052472089314194115,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.220446049250313e-16,
+        "right_null_expected_repeat_fp_proportion": 0.042311802232854856,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": true,
+          "1.0": true
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.05247208931419389,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.551627825783364,
+          0.673074597325998
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Base",
+        "seed": 303
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.09414758269720103,
+        "alert_set_jaccard": 0.827906976744186,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": true,
+        "left": {
+          "configuration": "LGBM-Base",
+          "seed": 303
+        },
+        "paired_difference_percentage_points": 0.1594896331738438,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": true
+        },
+        "unadjusted_90_percent_ci": [
+          -0.44461028192371416,
+          0.7800921411856478
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 303
+      }
+    },
+    {
+      "comparison_index": 27,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.09003189792663527,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04319138755980862,
+        "paired_excess_persistence_difference_percentage_points": 0.707416267942583,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.220446049250313e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04229106858054227,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.7074162679425828,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.21477675524335607,
+          1.322952018426554
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 20260916
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.08787107718405429,
+        "alert_set_jaccard": 0.8384531420552004,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 20260916
+        },
+        "paired_difference_percentage_points": 0.7974481658692181,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 20260916
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.30480865316999134,
+          1.4129839163531892
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 20260916
+      }
+    },
+    {
+      "comparison_index": 28,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.08429027113237633,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04349282296650718,
+        "paired_excess_persistence_difference_percentage_points": -0.7222488038277504,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.220446049250313e-16,
+        "right_null_expected_repeat_fp_proportion": 0.04264992025518342,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": -0.7222488038277506,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -1.4690123287357904,
+          -0.08429027113237633
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 101
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.10212044105173879,
+        "alert_set_jaccard": 0.8146837001693089,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 101
+        },
+        "paired_difference_percentage_points": -0.6379585326953743,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 101
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          -1.384722057603414,
+          0.0
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 101
+      }
+    },
+    {
+      "comparison_index": 29,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.2705741626794253,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.043430622009569375,
+        "paired_excess_persistence_difference_percentage_points": 0.8458532695374812,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 0.0,
+        "right_null_expected_repeat_fp_proportion": 0.04072488038277512,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.8458532695374812,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          0.19526434663734543,
+          1.5327045258451655
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 202
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.10229007633587783,
+        "alert_set_jaccard": 0.814404432132964,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 202
+        },
+        "paired_difference_percentage_points": 1.1164274322169065,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 202
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.46583850931677073,
+          1.8032786885245908
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 202
+      }
+    },
+    {
+      "comparison_index": 30,
+      "comparison_type": "between_configuration_same_seed",
+      "fixed_null_excess_persistence_correction": {
+        "constant_shift_percentage_points": -0.07615629984051159,
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "false_interpretation": "criterion_not_met_not_evidence_of_non_equivalence",
+        "left_null_expected_repeat_fp_proportion": 0.04307336523125997,
+        "paired_excess_persistence_difference_percentage_points": 0.5618022328548633,
+        "point_estimate_crosscheck_absolute_error_percentage_points": 2.220446049250313e-16,
+        "right_null_expected_repeat_fp_proportion": 0.042311802232854856,
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "translated_legacy_point_estimate_percentage_points": 0.5618022328548635,
+        "unadjusted_90_percent_paired_entity_bootstrap_ci": [
+          -0.07615629984051159,
+          1.2204401345192935
+        ]
+      },
+      "left": {
+        "configuration": "LGBM-Small",
+        "seed": 303
+      },
+      "legacy_observed_proportion_implementation": {
+        "alert_churn": 0.09431721798134007,
+        "alert_set_jaccard": 0.8276236242443032,
+        "comparison_type": "between_configuration_same_seed",
+        "equivalent_at_primary_margin_0_82_pp": false,
+        "left": {
+          "configuration": "LGBM-Small",
+          "seed": 303
+        },
+        "paired_difference_percentage_points": 0.6379585326953752,
+        "right": {
+          "configuration": "LGBM-Large",
+          "seed": 303
+        },
+        "sensitivity_margin_assessments": {
+          "0.5": false,
+          "0.75": false,
+          "1.0": false
+        },
+        "unadjusted_90_percent_ci": [
+          0.0,
+          1.296596434359805
+        ]
+      },
+      "right": {
+        "configuration": "LGBM-Large",
+        "seed": 303
+      }
+    }
+  ],
+  "conditioning_assumption": "Each model-level context-conditioned null expectation is held fixed across the paired entity bootstrap replicates.",
+  "correction_method": "constant_translation_of_legacy_observed_proportion_bootstrap",
+  "interpretation_guardrail": "A false equivalence assessment means the strict equivalence criterion was not met; it is not evidence that the models are non-equivalent.",
+  "legacy_implementation": "paired entity bootstrap of observed repeat-FP proportions; retained verbatim for audit",
+  "primary_margin_percentage_points": 0.82,
+  "schema": "rq2_fixed_model_level_null_constant_translation_v1",
+  "scientific_estimand": "paired_difference_in_5_19_absolute_excess_persistence_percentage_points",
+  "sensitivity_margins_percentage_points": [
+    0.5,
+    0.75,
+    1.0
+  ]
+}

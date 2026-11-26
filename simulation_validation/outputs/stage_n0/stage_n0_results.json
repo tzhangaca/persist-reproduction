@@ -1,0 +1,143 @@
+{
+  "K_s": {
+    "L3:calendar_day::2026-01-01": 2,
+    "L3:calendar_day::2026-01-02": 2,
+    "L3:calendar_day::2026-01-03": 2
+  },
+  "absolute_error": 0.0,
+  "analytical_mu_cond": 0.677037037037037,
+  "eligible_entity_count": 3,
+  "entity_probabilities": [
+    {
+      "entity_id": "A",
+      "n_is_by_final_stratum": {
+        "L3:calendar_day::2026-01-01": 2,
+        "L3:calendar_day::2026-01-02": 2,
+        "L3:calendar_day::2026-01-03": 1
+      },
+      "per_stratum_probabilities": [
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-01",
+          "n_is": 2,
+          "p0_is": 0.4,
+          "p1_is": 0.5333333333333333
+        },
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-02",
+          "n_is": 2,
+          "p0_is": 0.4,
+          "p1_is": 0.5333333333333333
+        },
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-03",
+          "n_is": 1,
+          "p0_is": 0.6666666666666666,
+          "p1_is": 0.3333333333333333
+        }
+      ],
+      "prob_one_i": 0.3377777777777778,
+      "prob_repeat_i": 0.5555555555555556,
+      "prob_zero_i": 0.10666666666666669,
+      "probability_sum": 1.0,
+      "total_eligible_exposure": 5
+    },
+    {
+      "entity_id": "B",
+      "n_is_by_final_stratum": {
+        "L3:calendar_day::2026-01-01": 2,
+        "L3:calendar_day::2026-01-02": 1,
+        "L3:calendar_day::2026-01-03": 3
+      },
+      "per_stratum_probabilities": [
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-01",
+          "n_is": 2,
+          "p0_is": 0.4,
+          "p1_is": 0.5333333333333333
+        },
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-02",
+          "n_is": 1,
+          "p0_is": 0.6666666666666666,
+          "p1_is": 0.3333333333333333
+        },
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-03",
+          "n_is": 3,
+          "p0_is": 0.2,
+          "p1_is": 0.6
+        }
+      ],
+      "prob_one_i": 0.2577777777777778,
+      "prob_repeat_i": 0.6888888888888889,
+      "prob_zero_i": 0.05333333333333334,
+      "probability_sum": 1.0,
+      "total_eligible_exposure": 6
+    },
+    {
+      "entity_id": "C",
+      "n_is_by_final_stratum": {
+        "L3:calendar_day::2026-01-01": 2,
+        "L3:calendar_day::2026-01-02": 3,
+        "L3:calendar_day::2026-01-03": 2
+      },
+      "per_stratum_probabilities": [
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-01",
+          "n_is": 2,
+          "p0_is": 0.4,
+          "p1_is": 0.5333333333333333
+        },
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-02",
+          "n_is": 3,
+          "p0_is": 0.2,
+          "p1_is": 0.6
+        },
+        {
+          "K_s": 2,
+          "M_s": 6,
+          "final_stratum_id": "L3:calendar_day::2026-01-03",
+          "n_is": 2,
+          "p0_is": 0.4,
+          "p1_is": 0.5333333333333333
+        }
+      ],
+      "prob_one_i": 0.18133333333333335,
+      "prob_repeat_i": 0.7866666666666666,
+      "prob_zero_i": 0.03200000000000001,
+      "probability_sum": 1.0,
+      "total_eligible_exposure": 7
+    }
+  ],
+  "final_stratum_sizes": {
+    "L3:calendar_day::2026-01-01": 6,
+    "L3:calendar_day::2026-01-02": 6,
+    "L3:calendar_day::2026-01-03": 6
+  },
+  "fixture_id": "stage_a_primary_three_strata_unequal_exposure_v1",
+  "fixture_sha256": "9b7cf314563a5de09195070d93860599cf700775f97a974695dd0ac56c27774d",
+  "full_stage_n_implemented": false,
+  "production_conditional_independence_basis": "simulate_context_reference independently applies rng.permutation to the fixed flag vector inside each disjoint final-stratum position group",
+  "stage": "N0",
+  "stage_a_exact_allocation_count": 3375,
+  "stage_a_exact_reference_mean": 0.677037037037037,
+  "validation_status": "PASS",
+  "validation_tolerance": 1e-12
+}

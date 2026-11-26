@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying paper when using the reproduction package."
+title: "PERSIST: Exposure-Adjusted Auditing of Repeated False Positives in Payment Fraud Detection — Reproduction Package"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Tongchen
+    orcid: https://orcid.org/0009-0003-9076-0678
+version: 1.0.0
+license: Apache-2.0

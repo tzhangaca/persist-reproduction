@@ -1,0 +1,8 @@
+{
+  "stage": "N0",
+  "purpose": "analytical_conditional_mean_oracle_validation",
+  "validation_tolerance": 1e-12,
+  "stage_a_fixture_id": "stage_a_primary_three_strata_unequal_exposure_v1",
+  "stage_a_final_commit": "bc1b41e3e4c4f4a6f3ea81e6da671ff31c0e7d08",
+  "stage_e_final_commit": "aea6fd565f564b852c82b58ab8b2e123f5211a4a"
+}

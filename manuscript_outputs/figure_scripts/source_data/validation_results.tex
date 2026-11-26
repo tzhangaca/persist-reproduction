@@ -1,0 +1,66 @@
+\subsection{Exact Checks, Estimability, and Null Calibration}
+\label{sec:validation_results_foundation}
+
+Stage A's exhaustive enumeration of 3,375 allocations gave mean persistence 0.677037, matching the Stage N0 analytic mean. The production mean from 2,000 draws was 0.668667. Stage E distinguished zero repetition with eligible entities, empty populations, and a single-class audit that permits persistence estimation even if the full evaluation runner stops.
+
+Across Stage N settings, the 5,000-draw observed-minus-analytic null contrasts had means close to zero, with Monte Carlo intervals covering zero. The 2,000-draw upper reference-interval endpoint nevertheless differed from the 50,000-draw estimate by $-4.000$ pp at $N_e=25$ and $-0.975$ pp at $N_e=100$ (Table~\ref{tab:validation_resolution}), changing the observed fraction outside the intervals. This variation measures Monte Carlo resolution of a discrete reference distribution.
+
+\begin{table*}[!t]
+\centering
+\caption{Stage N reference resolution under the frozen null generator. The two intervals are 95\% conditional-permutation \emph{reference} intervals from 50,000 and 2,000 draws, respectively. Outside rates use the same 5,000 null-generated observed persistence values. Interval endpoints are proportions; grid spacing and endpoint differences are percentage points (pp).}
+\label{tab:validation_resolution}
+\fontsize{7.7pt}{9.0pt}\selectfont
+\setlength{\tabcolsep}{2.9pt}
+\begin{adjustbox}{max width=0.96\textwidth}
+\begin{tabular}{rrrrrrr}
+\toprule
+$N_e$ & Grid (pp) & 50,000-draw ref. & 2,000-draw ref. & Outside 50k & Outside 2k & Upper shift (pp) \\
+\midrule
+10 & 10.000 & [0, .100] & [0, .100] & 0.0000 & 0.0000 & 0 \\
+25 & 4.000 & [0, .080] & [0, .040] & 0.0000 & 0.0312 & -4.000 \\
+50 & 2.000 & [0, .060] & [0, .060] & 0.0030 & 0.0030 & 0 \\
+100 & 1.000 & [0, .050] & [0, .04025] & 0.0030 & 0.0286 & -0.975 \\
+250 & 0.400 & [.008, .036] & [.008, .036] & 0.0266 & 0.0266 & 0 \\
+627 & 0.1595 & [.01276, .03190] & [.01276, .03190] & 0.0270 & 0.0270 & 0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
+
+\subsection{Context Granularity and Direct Entity Propensity}
+\label{sec:validation_results_h}
+
+Table~\ref{tab:validation_mechanisms} summarizes the primary $N_e=627$ controlled mechanisms. In H1, mean observed persistence was 0.040534 at every granularity because the observed flag allocation was unchanged. The analytic reference expectation increased from 0.031560 at five bins to 0.040276 at 50 bins, so mean excess fell from 0.008974 to 0.000258. Across 200 paired histories, the mean $\delta_5-\delta_{50}$ was 0.008715 (0.872 pp), with a normal 95\% Monte Carlo interval for the \emph{mean contrast} of [0.008411, 0.009020]; the paired contrast was positive in 200 of 200 histories. In contrast, the H0 control's mean excess was near zero across the same scan and its mean $\delta_5-\delta_{50}$ was 0.000125 with interval [-0.000095, 0.000345]. These intervals summarize variation across independently generated simulation histories.
+
+The mean H1 transaction-weighted within-stratum context standard deviation declined from 0.400331 to 0.090820 as bin count increased. The control's within-stratum variation also declined (0.321356 to 0.072933), but without comparable systematic excess attenuation. On the three-bin-count common grid $G=5,10,20$, the mean H1 contrast $\delta_5-\delta_{20}$ was 0.007785 (95\% Monte Carlo interval [0.007434, 0.008136]) at $N_e=250$ and 0.007367 ([0.007165, 0.007569]) at $N_e=627$. The corresponding H0 contrasts were 0.000063 and 0.000004, with both intervals including zero. Monotone nonincreasing excess occurred in 95.0\% of H1 histories on the three-point $N_e=250$ grid and 83.0\% on the four-point $N_e=627$ grid. The grids contain different numbers of comparisons.
+
+\Figure[!t](topskip=-4pt,midskip=-2pt,botskip=-3pt)[width=0.98\columnwidth]{figures/Figure_B_Context_Granularity_Compact.pdf}{Simulated excess persistence as context bins become finer (200 histories, $N_e=627$, pp). Blue H1: omitted-context effect attenuates; green/orange C: stable entity propensity persists; red/purple: controls. Colors denote simulation mechanisms, not model families. \label{fig:context_granularity}}
+
+\label{sec:validation_results_c}
+
+The independent direct-propensity mechanism produced a different response to reference refinement. For $N_e=627$, the $\sigma=1$ mechanism had mean excess of 0.010894 at $G=5$ and 0.010885 at $G=50$, a paired mean decrease of only 0.00000893 (0.000893 pp), with a 95\% Monte Carlo interval of [-0.00000477, 0.00002263]. Its mean positive excess was thus sustained across the same conditioning partitions that substantially attenuated the H1 excess. At $\sigma=0.5$, the corresponding means were 0.003278 and 0.003264. The small paired decrease of 0.00001423 had a conditional simulation-mean interval [0.00000085, 0.00002761]. The direct-entity mechanism was comparatively insensitive to context-bin refinement. The $\sigma=0$ equal-weight control had mean excess close to zero and no systematic refinement trend.
+
+\begin{table}[!t]
+\centering
+\caption{Controlled mechanisms at $N_e=627$: mean excess $\bar\delta_G$ for $G$ context bins, and the paired contrast over 200 simulated histories (all proportions, not pp). H0 is a score-based control, H1 omits relevant context, and C varies entity propensity.}
+\label{tab:validation_mechanisms}
+\fontsize{8.1pt}{9.1pt}\selectfont
+\setlength{\tabcolsep}{3.0pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Mechanism & $\bar\delta_5$ & $\bar\delta_{10}$ & $\bar\delta_{20}$ & $\bar\delta_{50}$ & $\overline{\delta_5-\delta_{50}}$ \\
+\midrule
+H0 control & .000246 & .000240 & .000242 & .000121 & .000125 \\
+H1 omitted & .008974 & .004442 & .001607 & .000258 & .008715 \\
+C, $\sigma=0$ & .000144 & .000144 & .000142 & .000137 & .000007 \\
+C, $\sigma=0.5$ & .003278 & .003277 & .003272 & .003264 & .000014 \\
+C, $\sigma=1.0$ & .010894 & .010897 & .010892 & .010885 & .000009 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+At $N_e=627$, mean Stage C observed persistence increased with $\sigma$: 0.02180, 0.02494, and 0.03255 at $\sigma=0,0.5,1$, respectively. The independent latent propensity defines the controlled mechanism in Stage C.
+
+The contrasting responses of H and C show why an excess estimate should be examined across plausible conditioning schemes. Identifying the operative mechanism in actual payment histories requires further information about the transactions and entity links.

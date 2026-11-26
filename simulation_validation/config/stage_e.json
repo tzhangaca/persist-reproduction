@@ -1,0 +1,8 @@
+{
+  "stage": "E",
+  "purpose": "preflight_and_non_estimability_validation",
+  "synthetic_permutation_replicates": 31,
+  "synthetic_permutation_seed": 2026091601,
+  "frozen_empirical_commit": "775286696ce0523555a9c996d5f51843df78ff07",
+  "stage_a_final_commit": "bc1b41e3e4c4f4a6f3ea81e6da671ff31c0e7d08"
+}

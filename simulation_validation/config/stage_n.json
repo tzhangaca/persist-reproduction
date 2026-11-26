@@ -1,0 +1,53 @@
+{
+  "stage": "N",
+  "purpose": "correctly_specified_conditional_null_and_reference_resolution_validation",
+  "eligible_entity_grid": [10, 25, 50, 100, 250, 627],
+  "exposure_cycle": [5, 7, 10, 13, 19],
+  "calendar_days": ["2026-03-01", "2026-03-02", "2026-03-03", "2026-03-04"],
+  "six_hour_block": 0,
+  "amount_bin": 0,
+  "environment": "fraud_detection_handbook",
+  "k_s_seed": 2026092701,
+  "highres_B": 50000,
+  "highres_seeds": {
+    "10": 2026092710,
+    "25": 2026092725,
+    "50": 2026092750,
+    "100": 2026092800,
+    "250": 2026092950,
+    "627": 2026093327
+  },
+  "production_B": 2000,
+  "production_seeds": {
+    "10": 2026093410,
+    "25": 2026093425,
+    "50": 2026093450,
+    "100": 2026093500,
+    "250": 2026093650,
+    "627": 2026094027
+  },
+  "R_null": 5000,
+  "null_observed_seeds": {
+    "10": 2026094110,
+    "25": 2026094125,
+    "50": 2026094150,
+    "100": 2026094200,
+    "250": 2026094350,
+    "627": 2026094727
+  },
+  "quantile_method": "linear",
+  "quantile_probabilities": [0.025, 0.975],
+  "variance_ddof": 0,
+  "diagnostic_absolute_z_max": 3.0,
+  "validation_tolerance": 1e-12,
+  "runtime_pilot": {
+    "N_e": 627,
+    "replicates": 250,
+    "seed": 2026094999,
+    "projection_B": 50000,
+    "all_fixture_projection_multiplier": 6,
+    "practical_max_projected_total_seconds": 7200
+  },
+  "frozen_empirical_commit": "775286696ce0523555a9c996d5f51843df78ff07",
+  "starting_stage_n0_commit": "8152a750655dc57f69a6dcef18e3e5a1798ca116"
+}

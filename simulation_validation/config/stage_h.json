@@ -1,0 +1,53 @@
+{
+  "stage": "H",
+  "purpose": "omitted_within_stratum_context_and_conditioning_granularity_sensitivity",
+  "post_confirmatory_method_validation": true,
+  "entity_counts": [250, 627],
+  "mechanisms": ["H0_CONTROL", "H1_OMITTED_CONTEXT"],
+  "formal_replicates_per_combination": 200,
+  "granularities": [5, 10, 20, 50],
+  "exposure_cycle": [5, 7, 10, 13, 19],
+  "calendar_day": "2026-04-01",
+  "six_hour_block": 0,
+  "coarse_context": "STAGE_H_CONSTANT",
+  "entity_context_mean_sd": 0.75,
+  "transaction_context_noise_sd": 1.0,
+  "score_noise_sd": 0.5,
+  "amount_transform": "numpy.exp",
+  "quantile_implementation": "numpy.quantile",
+  "quantile_method": "linear",
+  "quantile_probabilities_rule": "j/G for j=1,...,G-1",
+  "cutpoint_assignment": "numpy.searchsorted(side=right)",
+  "interval_convention": "[-inf,c1), [c1,c2), ..., [c_last,+inf); values equal to a cutpoint enter the higher bin",
+  "duplicate_cutpoint_rule": "STOP_if_unique_cutpoint_count_is_not_G_minus_1",
+  "minimum_final_stratum_size": 20,
+  "summary_variance_ddof": 1,
+  "normal_interval_multiplier": 1.96,
+  "base_seed": 202609280000,
+  "mechanism_seed_offsets": {
+    "H0_CONTROL": 0,
+    "H1_OMITTED_CONTEXT": 1000000
+  },
+  "N_e_seed_offsets": {
+    "250": 250000,
+    "627": 627000
+  },
+  "replicate_seed_derivation_rule": "dataset_seed = base_seed + mechanism_seed_offset + N_e_seed_offset + replicate_id",
+  "component_stream_codes": {
+    "entity_context_mean": 11,
+    "calibration_transaction_noise": 22,
+    "audit_transaction_noise": 33,
+    "audit_score_noise": 44
+  },
+  "component_stream_derivation_rule": "numpy.random.SeedSequence([dataset_seed, component_stream_code]) initializes one independent default_rng per component",
+  "runtime_pilot": {
+    "N_e": 627,
+    "mechanism": "H1_OMITTED_CONTEXT",
+    "temporary_replicates": 10,
+    "base_seed": 909280000,
+    "projected_formal_dataset_count": 800,
+    "practicality_ceiling_seconds": 7200
+  },
+  "starting_commit": "2a95b99a04980c1f47b6294091358a53088766c7",
+  "frozen_empirical_commit": "775286696ce0523555a9c996d5f51843df78ff07"
+}

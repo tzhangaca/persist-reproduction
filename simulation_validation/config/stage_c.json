@@ -1,0 +1,36 @@
+{
+  "stage": "C",
+  "purpose": "direct_entity_propensity_control_with_granularity_scan",
+  "post_confirmatory_simulation_validation": true,
+  "entity_counts": [250, 627],
+  "formal_replicates_per_N_e": 200,
+  "granularities_by_N_e": {
+    "250": [5, 10, 20],
+    "627": [5, 10, 20, 50]
+  },
+  "common_cross_scale_grid": [5, 10, 20],
+  "sigma_weights": [0.0, 0.5, 1.0],
+  "weight_formula": "exp(sigma_weight*z_i - 0.5*sigma_weight^2)",
+  "allocation_formula": "priority_tx=-log(U_tx)/entity_weight_i; select exactly K smallest with transaction_id tie break",
+  "stage_c_base_seed": 2026092801,
+  "stage_c_seed_rule": "stage_c_seed = stage_c_base_seed + N_e*1000 + replicate_id",
+  "component_stream_codes": {
+    "entity_latent_z": 101,
+    "allocation_uniform": 202
+  },
+  "component_stream_rule": "numpy.random.SeedSequence([stage_c_base_seed,N_e,replicate_id,component_stream_code]) initializes an independent default_rng",
+  "weight_sd_ddof": 0,
+  "summary_variance_ddof": 1,
+  "normal_interval_multiplier": 1.96,
+  "minimum_final_stratum_size": 20,
+  "transaction_context_generator": "Stage H H0_CONTROL",
+  "frozen_stage_h_context_config": "simulation_validation/config/stage_h_amended.json",
+  "frozen_stage_h_feasibility": "simulation_validation/outputs/stage_h_feasibility/stage_h_structural_preflight.csv",
+  "frozen_stage_h_amended_replicates": "simulation_validation/outputs/stage_h_amended/stage_h_replicates.csv",
+  "frozen_stage_h_artifact_manifest_sha256": "026b780ef5acd6510eb56ea25e9e71372cb87784154c7feabdc56430b19a5707",
+  "frozen_stage_h_feasibility_sha256": "e9d1129352443690759c20c33e6fb2c0b8aa67bc37d28ecf8af1e3a81d7af38f",
+  "frozen_stage_h_amended_config_sha256": "d33ec2b9439c6fdd7d297a377f52211e9dd38c07702902b6ff4dc25ea04fb3de",
+  "starting_branch": "simulation-validation-stage-h-amended",
+  "starting_commit": "46fffc23eed0c194adc43073f19cfde88360bf29",
+  "frozen_empirical_commit": "775286696ce0523555a9c996d5f51843df78ff07"
+}

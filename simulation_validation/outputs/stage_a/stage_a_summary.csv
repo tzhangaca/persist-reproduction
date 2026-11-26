@@ -1,0 +1,10 @@
+fixture_id,row_type,status,eligible_entity_count,observed_repeat_fp_proportion,exact_allocation_count,exact_reference_mean,mc_reference_mean,absolute_mean_error,z_mc,support_value,exact_count,exact_proportion,mc_observed_count,mc_observed_proportion,mc_expected_count,mc_observed_minus_expected_count,pearson_chi_square_statistic,pearson_chi_square_degrees_of_freedom,pearson_chi_square_p_value
+stage_a_primary_three_strata_unequal_exposure_v1,primary_summary,PASS,3,0.6666666666666666,3375,0.677037037037037,0.6686666666666666,0.008370370370370361,-2.118632299176176,,,,,,,,4.485460114396803,2,0.10616826294117405
+stage_a_primary_three_strata_unequal_exposure_v1,exact_vs_mc_frequency,AUXILIARY_DIAGNOSTIC,,,3375,,,,,0.3333333333333333,424,0.12562962962962962,275,0.1375,251.25925925925924,23.740740740740762,,,
+stage_a_primary_three_strata_unequal_exposure_v1,exact_vs_mc_frequency,AUXILIARY_DIAGNOSTIC,,,3375,,,,,0.6666666666666666,2422,0.7176296296296296,1438,0.719,1435.2592592592591,2.7407407407408755,,,
+stage_a_primary_three_strata_unequal_exposure_v1,exact_vs_mc_frequency,AUXILIARY_DIAGNOSTIC,,,3375,,,,,1.0,529,0.15674074074074074,287,0.1435,313.48148148148147,-26.481481481481467,,,
+A1_estimable_zero,edge_fixture,ESTIMABLE,3,0.0,,,,,,,,,,,,,,,
+A2_no_eligible_entities,edge_fixture,NOT_ESTIMABLE,0,,,,,,,,,,,,,,,,
+A3_sparse_stratum_fallback,edge_fixture,PASS,,,,,,,,,,,,,,,,,
+A4_tie_at_fixed_budget_cutoff,edge_fixture,PASS,,,,,,,,,,,,,,,,,
+A5_fixed_budget_boundaries,edge_fixture,PASS,,,,,,,,,,,,,,,,,

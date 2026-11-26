@@ -1,0 +1,62 @@
+{
+  "additional_seeds": [
+    3886000116,
+    4247974516,
+    542507275,
+    2103181577,
+    231817451,
+    3458841535,
+    2568685910,
+    1433262265,
+    67976660,
+    3882285360,
+    4022827101,
+    850693474,
+    3216541420,
+    1045570035,
+    1475617058,
+    3238985506
+  ],
+  "all_20_seeds_in_execution_order": [
+    20260916,
+    101,
+    202,
+    303,
+    3886000116,
+    4247974516,
+    542507275,
+    2103181577,
+    231817451,
+    3458841535,
+    2568685910,
+    1433262265,
+    67976660,
+    3882285360,
+    4022827101,
+    850693474,
+    3216541420,
+    1045570035,
+    1475617058,
+    3238985506
+  ],
+  "classification": "POST_CONFIRMATORY_DESIGN_FROZEN_BEFORE_NEW_MODEL_OUTCOMES",
+  "counts": {
+    "additional": 16,
+    "original": 4,
+    "total": 20
+  },
+  "digest_to_integer": "first 4 digest bytes interpreted as unsigned big-endian uint32",
+  "hash_algorithm": "SHA-256",
+  "index_origin": 1,
+  "message_template": "Persistence-FDH-seed-extension-v1|index={index}",
+  "namespace": "Persistence-FDH-seed-extension-v1",
+  "original_seeds": [
+    20260916,
+    101,
+    202,
+    303
+  ],
+  "rejection_rule": "reject zero and any collision with an original or previously accepted seed",
+  "schema": "persistence_seed_stability_seed_list_v1",
+  "stop_rule": "stop immediately after 16 additional seeds are accepted"
+}

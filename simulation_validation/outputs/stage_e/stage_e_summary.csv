@@ -1,0 +1,9 @@
+fixture_id,persistence_estimable,full_pipeline_estimable,primary_status_code,audit_transaction_count,legitimate_transaction_count,fraud_transaction_count,eligible_entity_count,budget_k,fallback_used,classification_metrics_estimable
+E1_NO_ELIGIBLE_ENTITIES,False,False,NO_ELIGIBLE_ENTITIES,63,62,1,0,1,True,True
+E2_ESTIMABLE_ZERO_PERSISTENCE,True,True,OK,51,50,1,1,1,True,True
+E3_EMPTY_AUDIT_WINDOW,False,False,EMPTY_AUDIT_WINDOW,0,0,0,0,,False,False
+E4_NO_LEGITIMATE_TRANSACTIONS,False,False,NO_LEGITIMATE_TRANSACTIONS,31,0,31,0,0,False,False
+E5_PRODUCTION_FALLBACK,True,True,OK,75,45,30,3,1,True,True
+E6_UNRESOLVABLE_STRATIFICATION,,,NO_UNRESOLVABLE_PRODUCTION_STRATIFICATION_CASE_IDENTIFIED,,,,,,,
+E7_SINGLE_CLASS_AUDIT,True,False,PERSISTENCE_ESTIMABLE_CLASSIFICATION_METRICS_NOT_ESTIMABLE,100,100,0,2,2,True,False
+E8_ZERO_BUDGET,True,True,OK,31,24,7,1,0,True,True

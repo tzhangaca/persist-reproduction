@@ -1,0 +1,19 @@
+# Mirrors how the author's environment was built (conda list): conda packages for the compiled
+# numerical stack, pip (PyPI wheels) for the rest. Recorded conda builds (macOS arm64):
+# python 3.10.19 hf701271_0; numpy 2.2.5 py310h40d09ce_2; scipy 1.15.3 py310h132fc3c_1;
+# lightgbm 4.6.0 cpu_py_6 (conda-forge); libopenblas 0.3.30; llvm-openmp 21.1.8.
+# Resolution checked with `conda env create --dry-run` and `pip install --dry-run` (2026-11-05,
+# osx-arm64); NOT test-installed. Other platforms/BLAS builds may change floating point.
+name: fp_persistence_repro
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.19
+  - numpy=2.2.5
+  - scipy=1.15.3
+  - lightgbm=4.6.0
+  - pip
+  - git
+  - pip:
+      - -r requirements-lock.txt

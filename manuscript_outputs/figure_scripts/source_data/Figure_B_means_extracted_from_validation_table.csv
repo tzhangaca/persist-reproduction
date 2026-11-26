@@ -1,0 +1,21 @@
+source_table_label,mechanism,context_bins,mean_excess_proportion,source
+H0 control,H0 score-based control,5,0.000246,manuscript Table validation_mechanisms; 200-history means
+H0 control,H0 score-based control,10,0.000240,manuscript Table validation_mechanisms; 200-history means
+H0 control,H0 score-based control,20,0.000242,manuscript Table validation_mechanisms; 200-history means
+H0 control,H0 score-based control,50,0.000121,manuscript Table validation_mechanisms; 200-history means
+H1 omitted,H1 omitted context,5,0.008974,manuscript Table validation_mechanisms; 200-history means
+H1 omitted,H1 omitted context,10,0.004442,manuscript Table validation_mechanisms; 200-history means
+H1 omitted,H1 omitted context,20,0.001607,manuscript Table validation_mechanisms; 200-history means
+H1 omitted,H1 omitted context,50,0.000258,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=0$",C equal weight (sigma 0),5,0.000144,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=0$",C equal weight (sigma 0),10,0.000144,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=0$",C equal weight (sigma 0),20,0.000142,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=0$",C equal weight (sigma 0),50,0.000137,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=0.5$",C entity propensity (sigma 0.5),5,0.003278,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=0.5$",C entity propensity (sigma 0.5),10,0.003277,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=0.5$",C entity propensity (sigma 0.5),20,0.003272,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=0.5$",C entity propensity (sigma 0.5),50,0.003264,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=1.0$",C entity propensity (sigma 1.0),5,0.010894,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=1.0$",C entity propensity (sigma 1.0),10,0.010897,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=1.0$",C entity propensity (sigma 1.0),20,0.010892,manuscript Table validation_mechanisms; 200-history means
+"C, $\sigma=1.0$",C entity propensity (sigma 1.0),50,0.010885,manuscript Table validation_mechanisms; 200-history means

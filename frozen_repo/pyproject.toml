@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fp-persistence"
+version = "0.1.0"
+description = "Exposure-adjusted persistence of false positives in payment-fraud screening"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=2.2,<2.3",
+  "pandas>=2.3,<2.4",
+  "PyYAML>=6.0,<7",
+  "scipy>=1.15,<1.16",
+  "scikit-learn>=1.7,<1.8",
+  "lightgbm>=4.6,<4.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

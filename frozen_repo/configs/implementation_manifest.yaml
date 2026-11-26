@@ -1,0 +1,406 @@
+study:
+  preregistration_version: v3
+  preregistration_sha256: 63038e6e41cb26ecbdd831f1e720ced1426c075f6c6dd5dfe0c7d7e300a25c71
+
+access_provenance:
+  preregistration_frozen_before_confirmation_access: true
+  schema_inspected: true
+  schema_inspection_date: null
+  outcome_analysis_started: true
+
+scientific_rules:
+  exploratory_environment: IEEE-CIS
+  confirmation_environments: [sparkov, fraud_detection_handbook, ibm]
+  preserve_native_generated_prevalence: true
+  entity_identifiers_excluded: true
+  categorical_vocabulary_source: training_only
+  early_stopping_source: validation_only
+  primary_effect: observed_minus_context_null_percentage_points
+  secondary_outputs: [observed_expected_ratio, excess_repeated_fp_entity_count, null_95_percent_permutation_interval]
+  stable_entity_attributes_conditioned_in_primary_null: false
+  prohibited_analyses: [C(K), K_star, cost_frontiers, review_capacity_frontiers, capacity_constrained_queue_optimization, optimal_top_k_workload_selection]
+
+temporal_design:
+  audit_days: 31
+  validation_days: 31
+  training_rule: all_observations_before_validation
+
+population:
+  primary_legitimate_exposure_min: 5
+  primary_legitimate_exposure_max: 19
+  sensitivity_strata: [[2, 4], [20, null]]
+
+operating_point:
+  primary:
+    type: exact_legitimate_fraction
+    fraction: 0.02
+    exact_budget_k_rounding: nearest_integer_half_up
+    deterministic_tie_break_required: true
+    interpretation: retrospective_exact_budget_not_production_threshold
+  validation_frozen_sensitivity:
+    preregistered_status: optional
+    target_legitimate_fpr: 0.02
+
+repeat_fp:
+  minimum_false_positives: 2
+
+null_reference:
+  minimum_stratum_size: 20
+  semantic_context:
+    calendar_day: required
+    six_hour_block: required
+    amount_bin:
+      source: training_legitimate_only
+      definition: empirical_quintiles
+      target_bins: 5
+      quantile_probabilities: [0.20, 0.40, 0.60, 0.80]
+      duplicate_cutpoints: drop_deterministically
+      application_outer_bounds: infinite
+    coarse_context:
+      use_when_comparable_field_exists: true
+  hierarchical_fallback_order:
+    strategy: residual_partition
+    when_coarse_context_available:
+      - [calendar_day, six_hour_block, amount_bin, coarse_context]
+      - [calendar_day, six_hour_block, amount_bin]
+      - [calendar_day, six_hour_block]
+      - [calendar_day]
+    when_coarse_context_not_available:
+      - [calendar_day, six_hour_block, amount_bin]
+      - [calendar_day, six_hour_block]
+      - [calendar_day]
+  final_fallback: calendar_day
+  primary_hierarchy_by_environment:
+    sparkov:
+      - [calendar_day, six_hour_block, amount_bin, coarse_context]
+      - [calendar_day, six_hour_block, amount_bin]
+      - [calendar_day, six_hour_block]
+      - [calendar_day]
+    ibm:
+      - [calendar_day, six_hour_block, amount_bin, coarse_context]
+      - [calendar_day, six_hour_block, amount_bin]
+      - [calendar_day, six_hour_block]
+      - [calendar_day]
+    fraud_detection_handbook:
+      - [calendar_day, six_hour_block, amount_bin]
+      - [calendar_day, six_hour_block]
+      - [calendar_day]
+  supplemental_harmonized_no_coarse:
+    status: pre_outcome_supplemental
+    environments: [sparkov, ibm]
+    hierarchy:
+      - [calendar_day, six_hour_block, amount_bin]
+      - [calendar_day, six_hour_block]
+      - [calendar_day]
+    primary_preregistered_null_unchanged: true
+    cross_environment_primary_absolute_effects_directly_commensurable: false
+    pooled_confirmatory_inference: false
+  permutation_replicates: 2000
+  rng_seed: 2026091601
+
+bootstrap:
+  replicates: 2000
+  rng_seed: 2026091602
+  resampling_unit: entity
+  pairing: paired
+
+equivalence:
+  primary_margin_pp: 0.82
+  sensitivity_margins_pp: [0.50, 0.75, 1.00]
+  ci_level: 0.90
+  comparison_family:
+    status: frozen_pre_outcome
+    configurations: [LGBM-Base, LGBM-Small, LGBM-Large]
+    seeds: [20260916, 101, 202, 303]
+    within_configuration:
+      rule: every_unordered_seed_pair
+      comparisons_per_configuration: 6
+      total_comparisons: 18
+    between_configuration:
+      configuration_pairs:
+        - [LGBM-Base, LGBM-Small]
+        - [LGBM-Base, LGBM-Large]
+        - [LGBM-Small, LGBM-Large]
+      seed_pairing: same_seed
+      comparisons_per_configuration_pair: 4
+      total_comparisons: 12
+    total_comparisons: 30
+    performance_based_pair_selection: prohibited
+    reporting:
+      report_every_comparison: true
+      paired_difference_and_unadjusted_90_percent_ci: true
+      primary_margin_assessment: true
+      sensitivity_margin_assessments: true
+      equivalence_count_is_hypothesis_test: false
+      familywise_error_control_claimed: false
+
+model_seeds: [20260916, 101, 202, 303]
+models:
+  LGBM-Base: {learning_rate: 0.07, num_leaves: 31, min_data_in_leaf: 80, feature_fraction: 0.90, bagging_fraction: 0.85, bagging_freq: 1}
+  LGBM-Small: {learning_rate: 0.07, num_leaves: 15, min_data_in_leaf: 160, feature_fraction: 0.90, bagging_fraction: 0.85, bagging_freq: 1}
+  LGBM-Large: {learning_rate: 0.07, num_leaves: 63, min_data_in_leaf: 40, feature_fraction: 0.90, bagging_fraction: 0.85, bagging_freq: 1}
+
+core_field_integrity:
+  required_roles: [entity_id, timestamp, label, amount, transaction_id]
+  missing_or_parse_failure: fail_before_confirmation_analysis
+  silently_impute: false
+  silently_drop_malformed_rows: false
+  invent_replacement_identifier: false
+
+noncore_missing_values:
+  numeric: preserve_for_lightgbm_native_handling
+  categorical_vocabulary_source: training_only
+  categorical_missing_token: __MISSING__
+  categorical_unknown_token: __UNKNOWN__
+  expand_vocabulary_from_validation_or_audit: false
+  documented_semantic_blanks_require_field_review: true
+
+predictive_feature_policy:
+  allowed_semantics: [transaction_attributes, contextual_attributes, geographic_context, stable_non_identifier_profile_attributes]
+  prohibited_semantics:
+    - target_labels
+    - entity_identifiers
+    - transaction_or_event_identifiers
+    - raw_source_row_identifiers
+    - direct_personal_names
+    - exact_street_address_identifiers
+    - merchant_or_terminal_identity_fields
+    - fraud_scenario_bookkeeping
+    - redundant_raw_timestamp_bookkeeping
+    - indefensible_post_event_operational_outcomes
+  same_eligible_set_across_primary_capacity_configurations: true
+  performance_based_addition_or_removal: prohibited
+  common_temporal_features:
+    source: frozen_canonical_event_timestamp
+    raw_timestamp_predictive_use: prohibited
+    features:
+      event_hour: {type: categorical, definition: integer_0_to_23}
+      event_day_of_week: {type: categorical, definition: integer_0_to_6_monday_zero}
+      event_month: {type: categorical, definition: integer_1_to_12}
+  postal_code:
+    semantic_type: categorical
+    nonmissing_integer_like_format: five_character_zero_padded_string
+    missing: preserve_then_map_to___MISSING__
+    malformed: integrity_error
+  training_zero_information:
+    source: training_only
+    conditions: [no_observed_nonmissing_values, exactly_one_effective_state]
+    disposition: omit_from_predictive_fitting_and_record_in_run_metadata
+    validation_or_audit_may_restore_or_remove: false
+
+rq3:
+  primary_entity_by_environment:
+    sparkov: cc_num
+    ibm: __entity_id
+    fraud_detection_handbook: CUSTOMER_ID
+  ibm_user_only_sensitivity_redefines_primary_grouping: false
+  stability:
+    data_source: training_only
+    minimum_training_transactions_per_entity: 5
+    label_used: false
+    categorical_states:
+      representation: training_frozen_canonical
+      missing_state: __MISSING__
+      unknown_state_allowed_in_training: false
+    numeric_states:
+      purpose: rq3_stability_only_not_model_input_or_null_amount_bin
+      quantile_probabilities: [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90]
+      duplicate_cutpoints: drop_deterministically
+      outer_bounds: infinite
+      missing_state: __MISSING__
+    entity_weighting: equal
+    formula: one_minus_mean_entity_entropy_divided_by_entity_balanced_global_entropy
+    global_entropy_zero: training_zero_information_and_unranked
+    floating_point_clamp: negligible_excursions_only
+  grouping:
+    order: ascending_stability
+    tie_break: ascending_sha256_of_canonical_feature_name
+    group_size: floor_valid_feature_count_divided_by_2
+    low_group_label: transaction_varying
+    high_group_label: relatively_entity_stable
+    odd_feature_count: median_unassigned
+    fewer_than_two_valid_features: not_estimable
+  mechanism_models:
+    names: [Stable-Group, Varying-Group]
+    configuration: LGBM-Base
+    seeds: [20260916, 101, 202, 303]
+    separately_tuned: false
+    seed_selected_by_performance: false
+    stable_model_features: relatively_entity_stable
+    varying_model_features: transaction_varying
+    reuse_primary_pipeline:
+      - temporal_split
+      - training_only_preprocessing
+      - validation_early_stopping
+      - exact_top_2_percent_legitimate_audit_operating_point
+      - persistence_estimand
+      - primary_context_preserving_null
+      - permutation_implementation
+    included_in_rq2_comparison_family: false
+  reporting:
+    per_environment_per_seed_models: [Full LGBM-Base, Stable-Group LGBM-Base, Varying-Group LGBM-Base]
+    minimum_outputs:
+      - PR-AUC
+      - ROC-AUC
+      - exact_budget_persistence_excess
+      - observed_expected_persistence
+      - excess_repeated_fp_entity_count
+      - selected_feature_count
+      - feature_names
+      - feature_stability_scores
+    group_persistence_excess_seed_summary: [mean, sd, range]
+    feature_stability_table_always_reported: true
+    may_determine_rq1_or_rq2_retention: false
+    causal_claim_permitted: false
+  interpretation: descriptive_mechanism_evidence_or_association_not_causal
+
+remaining_preanalysis_decisions:
+  rq2_equivalence_comparison_set: frozen_30_prespecified_pairs
+  rq3_feature_stability_grouping: frozen_training_only_entity_balanced_normalized_entropy_v1
+
+datasets:
+  sparkov:
+    source_type: static_dataset
+    status: READY
+    source_artifacts:
+      - {name: fraudTrain.csv, sha256: fd7139200dbfcbed0b6742bbe05a4f1abce532c4fef20918228a651647a3e75d}
+      - {name: fraudTest.csv, sha256: 12d553ab19440c752d2531ee1af44bb64f12cc3d3839f1649f19e81c230545f0}
+    source_files_form_one_environment: true
+    source_filenames_define_scientific_split: false
+    entity_id_field: cc_num
+    timestamp_field: trans_date_trans_time
+    label_field: is_fraud
+    amount_field: amt
+    transaction_id_field: trans_num
+    coarse_context: {status: AVAILABLE, field: category}
+    parsing:
+      timestamp: {format: "%Y-%m-%d %H:%M:%S", auto_detection: false}
+      entity_id: {semantic_type: string_like}
+      transaction_id: {type: native_deterministic_event_id}
+      exported_row_index: {field: "", disposition: exclude_non_scientific_artifact}
+      ordering: [trans_date_trans_time, trans_num]
+    required_core_fields: [cc_num, trans_date_trans_time, is_fraud, amt, trans_num]
+    missing_data_rules: inherit_frozen_core_and_noncore_rules
+    required_feature_exclusions: ["", cc_num, trans_num, is_fraud]
+    eligible_features:
+      numeric: [amt, lat, long, city_pop, merch_lat, merch_long, age_years]
+      categorical: [category, gender, city, state, zip, job, event_hour, event_day_of_week, event_month]
+    derived_features:
+      age_years:
+        sources: [dob, trans_date_trans_time]
+        definition: completed_calendar_years_at_event_date
+      temporal: inherit_common_temporal_features
+      zip: inherit_frozen_postal_code_rule
+    feature_exclusions: ["", cc_num, trans_num, is_fraud, trans_date_trans_time, unix_time, first, last, street, merchant, dob]
+    schema_inspection: {inspected: true, inspection_date: 2026-09-16}
+  fraud_detection_handbook:
+    source_type: simulator
+    status: READY
+    generator:
+      implementation_source: https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook
+      generator_version: 81cf7d1714bb7b2f5b496407d9055d91dc68dc25
+      generator_source_path: Chapter_3_GettingStarted/SimulatedDataset.ipynb
+      generator_source_sha256: 3906c03740e37ecf1606f548fa937a2e8664127f76a54edad43d1bd64e9a731b
+      generator_seed:
+        mode: source_fixed_internal_rng_scheme
+        customer_profile_numpy_seed: 0
+        terminal_profile_numpy_seed: 1
+        base_transactions:
+          numpy_seed: integer_CUSTOMER_ID
+          python_random_seed: integer_CUSTOMER_ID
+        fraud_scenarios:
+          pandas_random_state: simulated_day
+          python_random_seed: simulated_day_where_specified
+        external_top_level_seed: not_applicable
+      generator_parameters:
+        n_customers: 5000
+        n_terminals: 10000
+        nb_days: 183
+        start_date: "2018-04-01"
+        r: 5
+      generated_data_path: data/generated/fdh/fdh_confirmation.csv
+      generated_metadata_path: data/generated/fdh/fdh_confirmation_metadata.json
+      generated_data_hash: 4f04feb3195e896df50f5047020dfbc54592345ed3bf4f064f2e9d6ca2e6153e
+      generation_timestamp: "2026-09-17T06:41:55.162685+00:00"
+      pilot_generation_permitted_before_freeze: false
+      generation_state: generated_and_hashed
+      serialization_contract:
+        encoding: UTF-8
+        index: false
+        line_terminator: "\\n"
+        datetime_format: "%Y-%m-%d %H:%M:%S"
+        integer_fields: base-10 integers without decimal suffix
+        TX_AMOUNT: fixed two-decimal source monetary precision
+        locale_dependent_formatting: false
+      generation_runtime_versions: {python: 3.10.19, numpy: 2.2.5, pandas: 2.3.3}
+    generator_configuration_rationale: published_large_example_provides_31_audit_31_validation_121_training_days_without_outcome_or_exposure_tuning
+    entity_id_field: CUSTOMER_ID
+    timestamp_field: TX_DATETIME
+    label_field: TX_FRAUD
+    amount_field: TX_AMOUNT
+    transaction_id_field: TRANSACTION_ID
+    coarse_context: {status: NOT_AVAILABLE, field: null}
+    required_core_fields: [CUSTOMER_ID, TX_DATETIME, TX_FRAUD, TX_AMOUNT, TRANSACTION_ID]
+    missing_data_rules: inherit_frozen_core_and_noncore_rules
+    required_feature_exclusions: [CUSTOMER_ID, TRANSACTION_ID, TX_FRAUD, TX_FRAUD_SCENARIO]
+    eligible_features:
+      numeric: [TX_AMOUNT]
+      categorical: [event_hour, event_day_of_week, event_month]
+    derived_features:
+      temporal: inherit_common_temporal_features
+    feature_exclusions: [CUSTOMER_ID, TRANSACTION_ID, TX_FRAUD, TX_FRAUD_SCENARIO, TERMINAL_ID, TX_DATETIME, TX_TIME_SECONDS, TX_TIME_DAYS]
+    schema_inspection: {inspected: true, inspection_date: 2026-09-16}
+  ibm:
+    source_type: static_dataset
+    status: READY
+    source_artifacts:
+      archive: {path: data/raw/ibm/transactions.tgz, sha256: e9f589a0958f40d60f81b1a2e8428db86e00c05755caf44fb055827976c0efa2}
+      extracted_csv: {path: data/raw/ibm/card_transaction.v1.csv, sha256: 68c438319cf27614d5564b7b520814036f0d7e087b3a17d8c15081848e0f02de}
+    entity_id_field: __entity_id
+    primary_entity:
+      source_fields: [User, Card]
+      representation: native_structured_tuple_of_validated_integer_identifiers
+      ordered_pair: true
+      semantic_level: payment_instrument
+    entity_choice_rationale: payment_instrument_pair_aligns_with_repeated_card_screening_and_cross_environment_card_like_semantics_without_exposure_inspection
+    supplemental_entity_sensitivity:
+      name: IBM User-only entity sensitivity
+      status: pre_outcome_supplemental_entity_definition_sensitivity
+      entity_id_field: User
+      may_redefine_primary_entity: false
+      exposure_distribution_inspection_before_execution: prohibited
+    timestamp_field: __event_timestamp
+    label_field: "Is Fraud?"
+    amount_field: Amount
+    transaction_id_field: __source_row_id
+    coarse_context: {status: AVAILABLE, field: MCC, semantic_type: categorical}
+    parsing:
+      entity_id:
+        source_fields: [User, Card]
+        validation: strict_integer_identifiers
+        output_field: __entity_id
+        encoding: native_ordered_tuple
+      timestamp:
+        source_fields: [Year, Month, Day, Time]
+        output_field: __event_timestamp
+        format: "%Y-%m-%d %H:%M"
+        auto_detection: false
+      amount:
+        strip_prefix: "$"
+        conversion: strict_numeric
+        parse_failure: integrity_error
+      transaction_id:
+        field: __source_row_id
+        rule: zero_based_physical_data_row_position_after_header
+        assign_before: [sorting, filtering, preprocessing, temporal_splitting, model_work]
+    required_core_fields: [User, Card, __entity_id, Year, Month, Day, Time, "Is Fraud?", Amount, __source_row_id]
+    missing_data_rules: inherit_frozen_core_and_noncore_rules
+    required_feature_exclusions: [User, Card, __entity_id, __source_row_id, "Is Fraud?"]
+    eligible_features:
+      numeric: [Amount]
+      categorical: ["Use Chip", "Merchant City", "Merchant State", Zip, MCC, event_hour, event_day_of_week, event_month]
+    derived_features:
+      temporal: inherit_common_temporal_features
+      Zip: inherit_frozen_postal_code_rule
+    feature_exclusions: [User, Card, __entity_id, __source_row_id, "Is Fraud?", Year, Month, Day, Time, __event_timestamp, "Merchant Name", "Errors?"]
+    schema_inspection: {inspected: true, inspection_date: 2026-09-16}

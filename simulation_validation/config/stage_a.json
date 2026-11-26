@@ -1,0 +1,10 @@
+{
+  "fixture_id": "stage_a_primary_three_strata_unequal_exposure_v1",
+  "mc_permutations": 2000,
+  "mc_seed": 2026091601,
+  "quantile_method": "linear",
+  "quantile_probabilities": [0.025, 0.975],
+  "variance_ddof": 0,
+  "mc_mean_standard_error_definition": "mc_reference_sd / sqrt(mc_permutations)",
+  "plausible_mc_absolute_z_max": 3.0
+}

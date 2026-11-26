@@ -1,0 +1,366 @@
+{
+  "absolute_mean_error": 0.008370370370370361,
+  "conditioning_statement": "mu_cond is conditional on the realized transaction histories, resolved final strata, and the realized flag total K_s in every final stratum",
+  "delta_realized": -0.010370370370370363,
+  "delta_realized_interpretation": "realized observed repeat-FP proportion minus the exact conditional reference mean; not a simulation heterogeneity parameter",
+  "distribution_level_diagnostic": {
+    "exact_support": [
+      0.3333333333333333,
+      0.6666666666666666,
+      1.0
+    ],
+    "exact_total": 3375,
+    "frequency_table": [
+      {
+        "exact_count": 424,
+        "exact_proportion": 0.12562962962962962,
+        "mc_expected_count": 251.25925925925924,
+        "mc_observed_count": 275,
+        "mc_observed_minus_expected_count": 23.740740740740762,
+        "mc_observed_proportion": 0.1375,
+        "repeat_fp_proportion": 0.3333333333333333
+      },
+      {
+        "exact_count": 2422,
+        "exact_proportion": 0.7176296296296296,
+        "mc_expected_count": 1435.2592592592591,
+        "mc_observed_count": 1438,
+        "mc_observed_minus_expected_count": 2.7407407407408755,
+        "mc_observed_proportion": 0.719,
+        "repeat_fp_proportion": 0.6666666666666666
+      },
+      {
+        "exact_count": 529,
+        "exact_proportion": 0.15674074074074074,
+        "mc_expected_count": 313.48148148148147,
+        "mc_observed_count": 287,
+        "mc_observed_minus_expected_count": -26.481481481481467,
+        "mc_observed_proportion": 0.1435,
+        "repeat_fp_proportion": 1.0
+      }
+    ],
+    "mc_observed_support": [
+      0.3333333333333333,
+      0.6666666666666666,
+      1.0
+    ],
+    "mc_support_is_subset_of_exact_support": true,
+    "mc_total": 2000,
+    "pearson_chi_square": {
+      "affects_stage_a_pass_fail": false,
+      "degrees_of_freedom": 2,
+      "p_value": 0.10616826294117405,
+      "role": "auxiliary_implementation_diagnostic_only",
+      "scientific_hypothesis_test": false,
+      "statistic": 4.485460114396803
+    }
+  },
+  "edge_cases": {
+    "A1_estimable_zero": {
+      "eligible_entity_count": 3,
+      "entity_records": [
+        {
+          "eligible": true,
+          "entity": "A",
+          "false_positive_count": 1,
+          "legitimate_exposure": 5,
+          "repeat_fp": false
+        },
+        {
+          "eligible": true,
+          "entity": "B",
+          "false_positive_count": 1,
+          "legitimate_exposure": 5,
+          "repeat_fp": false
+        },
+        {
+          "eligible": true,
+          "entity": "C",
+          "false_positive_count": 1,
+          "legitimate_exposure": 5,
+          "repeat_fp": false
+        }
+      ],
+      "repeat_fp_entity_count": 0,
+      "repeat_fp_proportion": 0.0,
+      "status": "ESTIMABLE"
+    },
+    "A2_no_eligible_entities": {
+      "eligible_entity_count": 0,
+      "entity_records": [
+        {
+          "eligible": false,
+          "entity": "A",
+          "false_positive_count": 1,
+          "legitimate_exposure": 4,
+          "repeat_fp": false
+        },
+        {
+          "eligible": false,
+          "entity": "B",
+          "false_positive_count": 1,
+          "legitimate_exposure": 4,
+          "repeat_fp": false
+        }
+      ],
+      "reason": "zero_eligible_entities",
+      "repeat_fp_proportion": null,
+      "status": "NOT_ESTIMABLE"
+    },
+    "A3_sparse_stratum_fallback": {
+      "fallback_levels_actually_used": [
+        1,
+        2,
+        3
+      ],
+      "final_conditioning_groups": [
+        {
+          "K_s": 2,
+          "fallback_level": 1,
+          "final_stratum_id": "L1:calendar_day,six_hour_block,amount_bin::2026-02-01|0|0",
+          "final_stratum_size": 20
+        },
+        {
+          "K_s": 2,
+          "fallback_level": 2,
+          "final_stratum_id": "L2:calendar_day,six_hour_block::2026-02-01|1",
+          "final_stratum_size": 20
+        },
+        {
+          "K_s": 2,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-01",
+          "final_stratum_size": 5
+        }
+      ],
+      "minimum_stratum_size": 20,
+      "requested_conditioning_structure": [
+        [
+          "calendar_day",
+          "six_hour_block",
+          "amount_bin"
+        ],
+        [
+          "calendar_day",
+          "six_hour_block"
+        ],
+        [
+          "calendar_day"
+        ]
+      ]
+    },
+    "A4_tie_at_fixed_budget_cutoff": {
+      "N_legitimate": 75,
+      "computed_K": 2,
+      "selected_transaction_ids": [
+        "tx000",
+        "tx005"
+      ],
+      "tie_break": "production descending score then ascending transaction_id",
+      "tied_transaction_ids_at_cutoff_score": [
+        "tx005",
+        "tx007",
+        "tx010"
+      ]
+    },
+    "A5_fixed_budget_boundaries": {
+      "cases": [
+        {
+          "N_legitimate": 0,
+          "computed_K": 0,
+          "selected_transaction_ids": []
+        },
+        {
+          "N_legitimate": 24,
+          "computed_K": 0,
+          "selected_transaction_ids": []
+        },
+        {
+          "N_legitimate": 25,
+          "computed_K": 1,
+          "selected_transaction_ids": [
+            "B000"
+          ]
+        },
+        {
+          "N_legitimate": 49,
+          "computed_K": 1,
+          "selected_transaction_ids": [
+            "B000"
+          ]
+        },
+        {
+          "N_legitimate": 50,
+          "computed_K": 1,
+          "selected_transaction_ids": [
+            "B000"
+          ]
+        },
+        {
+          "N_legitimate": 74,
+          "computed_K": 1,
+          "selected_transaction_ids": [
+            "B000"
+          ]
+        },
+        {
+          "N_legitimate": 75,
+          "computed_K": 2,
+          "selected_transaction_ids": [
+            "B000",
+            "B001"
+          ]
+        },
+        {
+          "N_legitimate": 99,
+          "computed_K": 2,
+          "selected_transaction_ids": [
+            "B000",
+            "B001"
+          ]
+        },
+        {
+          "N_legitimate": 100,
+          "computed_K": 2,
+          "selected_transaction_ids": [
+            "B000",
+            "B001"
+          ]
+        },
+        {
+          "N_legitimate": 124,
+          "computed_K": 2,
+          "selected_transaction_ids": [
+            "B000",
+            "B001"
+          ]
+        },
+        {
+          "N_legitimate": 125,
+          "computed_K": 3,
+          "selected_transaction_ids": [
+            "B000",
+            "B001",
+            "B002"
+          ]
+        }
+      ],
+      "production_matches_written_method_for_N_0_through_5000": true,
+      "written_method": "nearest_integer_half_up"
+    }
+  },
+  "eligible_entity_count": 3,
+  "entity_legitimate_exposures": {
+    "A": 5,
+    "B": 6,
+    "C": 7
+  },
+  "exact_allocation_count": 3375,
+  "exact_reference_interval_95": [
+    0.3333333333333333,
+    1.0
+  ],
+  "exact_reference_mean": 0.677037037037037,
+  "exact_reference_sd": 0.17682460523097224,
+  "exact_reference_variance": 0.03126694101508917,
+  "exact_repeat_fp_entity_count_distribution": {
+    "1": 424,
+    "2": 2422,
+    "3": 529
+  },
+  "exact_repeat_fp_proportion_distribution": {
+    "0.33333333333333331": 424,
+    "0.66666666666666663": 2422,
+    "1": 529
+  },
+  "final_stratum_sizes": {
+    "L3:calendar_day::2026-01-01": 6,
+    "L3:calendar_day::2026-01-02": 6,
+    "L3:calendar_day::2026-01-03": 6
+  },
+  "fixture_id": "stage_a_primary_three_strata_unequal_exposure_v1",
+  "flags_per_final_stratum": {
+    "L3:calendar_day::2026-01-01": 2,
+    "L3:calendar_day::2026-01-02": 2,
+    "L3:calendar_day::2026-01-03": 2
+  },
+  "mc_mean_standard_error": 0.003950836760878778,
+  "mc_mean_standard_error_definition": "mc_reference_sd / sqrt(mc_permutations)",
+  "mc_permutations": 2000,
+  "mc_reference_interval_95": [
+    0.3333333333333333,
+    1.0
+  ],
+  "mc_reference_mean": 0.6686666666666666,
+  "mc_reference_sd": 0.1766867913066006,
+  "mc_seed": 2026091601,
+  "observed_repeat_fp_entity_count": 2,
+  "observed_repeat_fp_proportion": 0.6666666666666666,
+  "permutation_interval_interpretation": "reference interval for repeat_fp_proportion, not a confidence interval for delta_realized",
+  "provenance": {
+    "frozen_empirical_commit": "775286696ce0523555a9c996d5f51843df78ff07",
+    "frozen_empirical_sources_modified": false,
+    "implementation_manifest_sha256": "126b2cfffcf12f1aba9371da1d0c94fb4fcdad0c4c66b4b6d235accd66ea2a06",
+    "production_functions_reused": [
+      "build_context_strata",
+      "primary_context_hierarchy",
+      "simulate_context_reference",
+      "compute_repeat_fp_by_entity",
+      "compute_persistence_summary",
+      "exact_budget_k",
+      "select_exact_legitimate_fraction",
+      "confirmation._persistence_for_population"
+    ],
+    "production_source_sha256": {
+      "src/fp_persistence/confirmation.py": "5b99a46b8becf1d638308955732a2dcd153fd257ffb63d21be8990b0df8f2df7",
+      "src/fp_persistence/null_reference.py": "14396ed587d639925c34a9fa142c40ca97c32b68210d2d29fefb203c67d82599",
+      "src/fp_persistence/operating_point.py": "a84f7a842906a7c29eed83c800aa98b2a505b59a18377a2bf65895d204c944a6",
+      "src/fp_persistence/persistence.py": "eca636c80d12450ba8079df66f4990ffecc2aca2ada7b0028bc5b86c0fb77aaa"
+    },
+    "stage_a_config_sha256": "8c4e29d9633506825fc860171bd7413ac38efd7b9761bafff334260414b0a309"
+  },
+  "quantile_convention": {
+    "implementation": "numpy.quantile",
+    "method": "linear",
+    "probabilities": [
+      0.025,
+      0.975
+    ]
+  },
+  "repeat_fp_minimum_flags": 2,
+  "stop_condition_review": {
+    "A_eligibility_logic_differs": false,
+    "B_fallback_ambiguous_or_not_reusable": false,
+    "C_budget_implementation_differs_from_written_method": false,
+    "D_permutations_cross_final_strata": false,
+    "E_MC_mean_beyond_plausible_error": false,
+    "F_repository_methods_statement_technically_wrong": false,
+    "F_review_scope": [
+      "preregistration/analysis_spec_frozen_v3.md",
+      "preregistration/analysis_spec_preoutcome_v4.md",
+      "README.md"
+    ],
+    "manuscript_file_present_in_repository": false
+  },
+  "validation_checks": {
+    "P_obs_zero_is_estimable_when_entities_exist": true,
+    "deterministic_cutoff_tie_break_matches_production": true,
+    "eligible_entity_logic_uses_production_implementation": true,
+    "every_exact_allocation_preserves_K_s": true,
+    "every_production_permutation_preserves_K_s": true,
+    "exact_allocation_count_is_3375": true,
+    "exact_distribution_counts_sum_to_3375": true,
+    "fixed_budget_rounding_matches_written_method": true,
+    "identical_seed_produces_identical_MC_output": true,
+    "mc_distribution_counts_sum_to_2000": true,
+    "mc_mean_within_plausible_error": true,
+    "mc_support_is_subset_of_exact_support": true,
+    "primary_fixture_has_multiple_reference_values": true,
+    "primary_fixture_has_unequal_exposure": true,
+    "repeat_fp_threshold_is_at_least_2": true,
+    "sparse_fallback_matches_production": true,
+    "zero_eligible_is_explicitly_not_estimable": true
+  },
+  "validation_status": "PASS",
+  "z_mc": -2.118632299176176
+}

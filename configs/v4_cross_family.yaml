@@ -1,0 +1,105 @@
+amendment:
+  version: v4
+  status: pre_outcome
+  base_v3_commit: 14f6db063d09c2297ae6de2ed7b7619b5453f478
+  base_v3_tag: pre-outcome-phase-1e-b-ready-2026-09-17
+  base_v3_sha256: 63038e6e41cb26ecbdd831f1e720ced1426c075f6c6dd5dfe0c7d7e300a25c71
+  only_scientific_extension: bounded_cross_family_rq1_robustness
+  outcome_analysis_started: false
+
+rq1_cross_family:
+  purpose: robustness_generalizability_not_classifier_leaderboard
+  families: [LogisticRegression, RandomForest, LGBM-Base]
+  seeds: [20260916, 101, 202, 303]
+  common_design:
+    same_frozen_features: true
+    same_temporal_split: true
+    same_population_and_sensitivities: true
+    same_exact_budget_operating_point: true
+    same_context_null: true
+    same_reporting: true
+  models:
+    LogisticRegression:
+      penalty: l2
+      C: 1.0
+      solver: saga
+      max_iter: 5000
+      tol: 0.0001
+      class_weight: null
+      random_state: seed
+      hyperparameter_search: false
+      numeric_preprocessing: [training_median_imputation, training_standard_scaler]
+      categorical_preprocessing: training_vocabulary_sparse_one_hot_missing_unknown
+    RandomForest:
+      n_estimators: 300
+      max_depth: 20
+      min_samples_leaf: 5
+      max_features: sqrt
+      bootstrap: true
+      class_weight: null
+      n_jobs: -1
+      random_state: seed
+      hyperparameter_search: false
+      numeric_preprocessing: [training_median_imputation]
+      categorical_preprocessing: training_vocabulary_sparse_one_hot_missing_unknown
+    LGBM-Base:
+      learning_rate: 0.07
+      num_leaves: 31
+      min_data_in_leaf: 80
+      feature_fraction: 0.90
+      bagging_fraction: 0.85
+      bagging_freq: 1
+      random_state: seed
+      categorical_preprocessing: training_only
+      early_stopping_source: validation_only
+      hyperparameter_search: false
+  seed_reporting:
+    complete_individual_results: true
+    family_summary: [median, minimum, maximum]
+    seeds_are_independent_scientific_observations: false
+    best_seed_selection: prohibited
+  family_classification:
+    persistence_observed: all_four_seed_excess_estimates_strictly_positive
+    inconsistent: mixed_strictly_positive_and_nonpositive
+    no_positive_persistence: all_four_seed_excess_estimates_nonpositive
+    formal_hypothesis_test: false
+  prohibited_rescue:
+    families: [XGBoost, TabNet, neural_models, any_other_classifier]
+    extra_seeds: true
+    extra_configurations: true
+    result_driven_feature_or_threshold_changes: true
+
+operating_point:
+  authoritative_source: preregistration/analysis_spec_frozen_v3.md
+  type: retrospective_exact_legitimate_false_positive_budget
+  fraction: 0.02
+  formula: K_equals_floor_0.02_times_N_legitimate_plus_0.5
+  integer_equivalent: K_equals_N_legitimate_plus_25_integer_divided_by_50
+  deterministic_tie_break: ascending_transaction_or_event_id
+  production_threshold: false
+  deployment_sensitivity: validation_frozen_threshold_targeting_approximately_2_percent_legitimate_fpr
+
+rq2:
+  changed: false
+  allowed_families: [LGBM-Base, LGBM-Small, LGBM-Large]
+  total_pairs: 30
+  cross_family_models_prohibited: true
+
+rq3:
+  changed: false
+  configuration: LGBM-Base
+  models: [Full, Stable-Group, Varying-Group]
+  training_only_stability: true
+  causal_claim: prohibited
+
+technical_infeasibility:
+  silent_specification_change: prohibited
+  pre_outcome_structural_testing_first: true
+  stop_and_report_before_any_restriction: true
+
+runner_implementation:
+  lightgbm_max_boosting_rounds: 1000
+  lightgbm_early_stopping_rounds: 50
+  lightgbm_early_stopping_metric: binary_logloss
+  early_stopping_source: validation_only
+  selected_from_outcomes: false

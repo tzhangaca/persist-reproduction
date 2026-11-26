@@ -1,0 +1,1303 @@
+{
+  "fixtures": {
+    "E1_NO_ELIGIBLE_ENTITIES": {
+      "audit_transaction_count": 63,
+      "blocking_conditions": [
+        "NO_ELIGIBLE_ENTITIES"
+      ],
+      "budget_k": 1,
+      "classification_metrics_estimable": true,
+      "eligible_entity_count": 0,
+      "entity_count_exposure_1": 62,
+      "entity_count_exposure_20_plus": 0,
+      "entity_count_exposure_2_to_4": 0,
+      "entity_count_exposure_5_to_19": 0,
+      "entity_count_total": 62,
+      "fallback_description": "production_residual_fallback_levels_3",
+      "fallback_used": true,
+      "final_K_s": {
+        "L3:calendar_day::2026-02-02": 1,
+        "L3:calendar_day::2026-02-03": 0,
+        "L3:calendar_day::2026-02-04": 0,
+        "L3:calendar_day::2026-02-05": 0,
+        "L3:calendar_day::2026-02-06": 0,
+        "L3:calendar_day::2026-02-07": 0,
+        "L3:calendar_day::2026-02-08": 0,
+        "L3:calendar_day::2026-02-09": 0,
+        "L3:calendar_day::2026-02-10": 0,
+        "L3:calendar_day::2026-02-11": 0,
+        "L3:calendar_day::2026-02-12": 0,
+        "L3:calendar_day::2026-02-13": 0,
+        "L3:calendar_day::2026-02-14": 0,
+        "L3:calendar_day::2026-02-15": 0,
+        "L3:calendar_day::2026-02-16": 0,
+        "L3:calendar_day::2026-02-17": 0,
+        "L3:calendar_day::2026-02-18": 0,
+        "L3:calendar_day::2026-02-19": 0,
+        "L3:calendar_day::2026-02-20": 0,
+        "L3:calendar_day::2026-02-21": 0,
+        "L3:calendar_day::2026-02-22": 0,
+        "L3:calendar_day::2026-02-23": 0,
+        "L3:calendar_day::2026-02-24": 0,
+        "L3:calendar_day::2026-02-25": 0,
+        "L3:calendar_day::2026-02-26": 0,
+        "L3:calendar_day::2026-02-27": 0,
+        "L3:calendar_day::2026-02-28": 0,
+        "L3:calendar_day::2026-03-01": 0,
+        "L3:calendar_day::2026-03-02": 0,
+        "L3:calendar_day::2026-03-03": 0,
+        "L3:calendar_day::2026-03-04": 0
+      },
+      "final_conditioning_structure": [
+        {
+          "K_s": 1,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-02",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-03",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-04",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-05",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-06",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-07",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-08",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-09",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-10",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-11",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-12",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-13",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-14",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-15",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-16",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-17",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-18",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-19",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-20",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-21",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-22",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-23",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-24",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-25",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-26",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-27",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-28",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-01",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-02",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-03",
+          "transaction_count": 2
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-04",
+          "transaction_count": 2
+        }
+      ],
+      "final_stratum_count": 31,
+      "fixture_id": "E1_NO_ELIGIBLE_ENTITIES",
+      "fraud_transaction_count": 1,
+      "full_pipeline_estimable": false,
+      "legitimate_transaction_count": 62,
+      "maximum_exposure": 1,
+      "median_exposure": 1.0,
+      "minimum_exposure": 1,
+      "model_scores_available": true,
+      "persistence_estimable": false,
+      "pipeline_component_status": {
+        "audit_window": "AVAILABLE",
+        "fixed_budget": "VALID",
+        "model_fitting": "NOT_EVALUATED_SUPPLIED_SCORES_PREFLIGHT",
+        "model_scores": "AVAILABLE_SUPPLIED",
+        "persistence": "NOT_ESTIMABLE_NO_ELIGIBLE_ENTITIES",
+        "pr_auc": "ESTIMABLE",
+        "roc_auc": "ESTIMABLE",
+        "stratification": "VALID"
+      },
+      "preferred_conditioning_structure": [
+        [
+          "calendar_day",
+          "six_hour_block",
+          "amount_bin"
+        ],
+        [
+          "calendar_day",
+          "six_hour_block"
+        ],
+        [
+          "calendar_day"
+        ]
+      ],
+      "primary_status_code": "NO_ELIGIBLE_ENTITIES",
+      "primary_status_message": "No entity satisfies the frozen primary exposure range of 5\u201319 legitimate transactions.",
+      "repeat_fp_entity_count": null,
+      "repeat_fp_proportion": null,
+      "warnings": []
+    },
+    "E2_ESTIMABLE_ZERO_PERSISTENCE": {
+      "audit_transaction_count": 51,
+      "blocking_conditions": [],
+      "budget_k": 1,
+      "classification_metrics_estimable": true,
+      "eligible_entity_count": 1,
+      "entity_count_exposure_1": 45,
+      "entity_count_exposure_20_plus": 0,
+      "entity_count_exposure_2_to_4": 0,
+      "entity_count_exposure_5_to_19": 1,
+      "entity_count_total": 46,
+      "fallback_description": "production_residual_fallback_levels_3",
+      "fallback_used": true,
+      "final_K_s": {
+        "L1:calendar_day,six_hour_block,amount_bin::2026-03-04|2|0": 1,
+        "L3:calendar_day::2026-02-02": 0,
+        "L3:calendar_day::2026-02-03": 0,
+        "L3:calendar_day::2026-02-04": 0,
+        "L3:calendar_day::2026-02-05": 0,
+        "L3:calendar_day::2026-02-06": 0,
+        "L3:calendar_day::2026-02-07": 0,
+        "L3:calendar_day::2026-02-08": 0,
+        "L3:calendar_day::2026-02-09": 0,
+        "L3:calendar_day::2026-02-10": 0,
+        "L3:calendar_day::2026-02-11": 0,
+        "L3:calendar_day::2026-02-12": 0,
+        "L3:calendar_day::2026-02-13": 0,
+        "L3:calendar_day::2026-02-14": 0,
+        "L3:calendar_day::2026-02-15": 0,
+        "L3:calendar_day::2026-02-16": 0,
+        "L3:calendar_day::2026-02-17": 0,
+        "L3:calendar_day::2026-02-18": 0,
+        "L3:calendar_day::2026-02-19": 0,
+        "L3:calendar_day::2026-02-20": 0,
+        "L3:calendar_day::2026-02-21": 0,
+        "L3:calendar_day::2026-02-22": 0,
+        "L3:calendar_day::2026-02-23": 0,
+        "L3:calendar_day::2026-02-24": 0,
+        "L3:calendar_day::2026-02-25": 0,
+        "L3:calendar_day::2026-02-26": 0,
+        "L3:calendar_day::2026-02-27": 0,
+        "L3:calendar_day::2026-02-28": 0,
+        "L3:calendar_day::2026-03-01": 0,
+        "L3:calendar_day::2026-03-02": 0,
+        "L3:calendar_day::2026-03-03": 0
+      },
+      "final_conditioning_structure": [
+        {
+          "K_s": 1,
+          "fallback_level": 1,
+          "final_stratum_id": "L1:calendar_day,six_hour_block,amount_bin::2026-03-04|2|0",
+          "transaction_count": 20
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-02",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-03",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-04",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-05",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-06",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-07",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-08",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-09",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-10",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-11",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-12",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-13",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-14",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-15",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-16",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-17",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-18",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-19",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-20",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-21",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-22",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-23",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-24",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-25",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-26",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-27",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-28",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-01",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-02",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-03",
+          "transaction_count": 1
+        }
+      ],
+      "final_stratum_count": 31,
+      "fixture_id": "E2_ESTIMABLE_ZERO_PERSISTENCE",
+      "fraud_transaction_count": 1,
+      "full_pipeline_estimable": true,
+      "legitimate_transaction_count": 50,
+      "maximum_exposure": 5,
+      "median_exposure": 1.0,
+      "minimum_exposure": 1,
+      "model_scores_available": true,
+      "persistence_estimable": true,
+      "pipeline_component_status": {
+        "audit_window": "AVAILABLE",
+        "fixed_budget": "VALID",
+        "model_fitting": "NOT_EVALUATED_SUPPLIED_SCORES_PREFLIGHT",
+        "model_scores": "AVAILABLE_SUPPLIED",
+        "persistence": "ESTIMABLE",
+        "pr_auc": "ESTIMABLE",
+        "roc_auc": "ESTIMABLE",
+        "stratification": "VALID"
+      },
+      "preferred_conditioning_structure": [
+        [
+          "calendar_day",
+          "six_hour_block",
+          "amount_bin"
+        ],
+        [
+          "calendar_day",
+          "six_hour_block"
+        ],
+        [
+          "calendar_day"
+        ]
+      ],
+      "primary_status_code": "OK",
+      "primary_status_message": "Persistence and the supplied-score empirical evaluation pipeline are estimable.",
+      "repeat_fp_entity_count": 0,
+      "repeat_fp_proportion": 0.0,
+      "warnings": []
+    },
+    "E3_EMPTY_AUDIT_WINDOW": {
+      "audit_transaction_count": 0,
+      "blocking_conditions": [
+        "EMPTY_AUDIT_WINDOW"
+      ],
+      "budget_k": null,
+      "classification_metrics_estimable": false,
+      "eligible_entity_count": 0,
+      "entity_count_exposure_1": 0,
+      "entity_count_exposure_20_plus": 0,
+      "entity_count_exposure_2_to_4": 0,
+      "entity_count_exposure_5_to_19": 0,
+      "entity_count_total": 0,
+      "fallback_description": "not_evaluated",
+      "fallback_used": false,
+      "final_K_s": {},
+      "final_conditioning_structure": [],
+      "final_stratum_count": 0,
+      "fixture_id": "E3_EMPTY_AUDIT_WINDOW",
+      "fraud_transaction_count": 0,
+      "full_pipeline_estimable": false,
+      "legitimate_transaction_count": 0,
+      "maximum_exposure": null,
+      "median_exposure": null,
+      "minimum_exposure": null,
+      "model_scores_available": false,
+      "persistence_estimable": false,
+      "pipeline_component_status": {
+        "audit_window": "EMPTY",
+        "fixed_budget": "NOT_EVALUATED",
+        "model_fitting": "NOT_EVALUATED_SUPPLIED_SCORES_PREFLIGHT",
+        "model_scores": "NOT_AVAILABLE",
+        "persistence": "NOT_ESTIMABLE_EMPTY_AUDIT_WINDOW",
+        "pr_auc": "NOT_ESTIMABLE_EMPTY_AUDIT_WINDOW",
+        "roc_auc": "NOT_ESTIMABLE_EMPTY_AUDIT_WINDOW",
+        "stratification": "NOT_EVALUATED"
+      },
+      "preferred_conditioning_structure": [
+        [
+          "calendar_day",
+          "six_hour_block",
+          "amount_bin"
+        ],
+        [
+          "calendar_day",
+          "six_hour_block"
+        ],
+        [
+          "calendar_day"
+        ]
+      ],
+      "primary_status_code": "EMPTY_AUDIT_WINDOW",
+      "primary_status_message": "The configured audit window contains zero transactions.",
+      "repeat_fp_entity_count": null,
+      "repeat_fp_proportion": null,
+      "warnings": []
+    },
+    "E4_NO_LEGITIMATE_TRANSACTIONS": {
+      "audit_transaction_count": 31,
+      "blocking_conditions": [
+        "NO_LEGITIMATE_TRANSACTIONS"
+      ],
+      "budget_k": 0,
+      "classification_metrics_estimable": false,
+      "eligible_entity_count": 0,
+      "entity_count_exposure_1": 0,
+      "entity_count_exposure_20_plus": 0,
+      "entity_count_exposure_2_to_4": 0,
+      "entity_count_exposure_5_to_19": 0,
+      "entity_count_total": 0,
+      "fallback_description": "not_evaluated",
+      "fallback_used": false,
+      "final_K_s": {},
+      "final_conditioning_structure": [],
+      "final_stratum_count": 0,
+      "fixture_id": "E4_NO_LEGITIMATE_TRANSACTIONS",
+      "fraud_transaction_count": 31,
+      "full_pipeline_estimable": false,
+      "legitimate_transaction_count": 0,
+      "maximum_exposure": null,
+      "median_exposure": null,
+      "minimum_exposure": null,
+      "model_scores_available": true,
+      "persistence_estimable": false,
+      "pipeline_component_status": {
+        "audit_window": "AVAILABLE",
+        "fixed_budget": "VALID",
+        "model_fitting": "NOT_EVALUATED_SUPPLIED_SCORES_PREFLIGHT",
+        "model_scores": "AVAILABLE_SUPPLIED",
+        "persistence": "NOT_ESTIMABLE_NO_LEGITIMATE_TRANSACTIONS",
+        "pr_auc": "NOT_ESTIMABLE_SINGLE_CLASS",
+        "roc_auc": "NOT_ESTIMABLE_SINGLE_CLASS",
+        "stratification": "NOT_APPLICABLE_NO_LEGITIMATE_TRANSACTIONS"
+      },
+      "preferred_conditioning_structure": [
+        [
+          "calendar_day",
+          "six_hour_block",
+          "amount_bin"
+        ],
+        [
+          "calendar_day",
+          "six_hour_block"
+        ],
+        [
+          "calendar_day"
+        ]
+      ],
+      "primary_status_code": "NO_LEGITIMATE_TRANSACTIONS",
+      "primary_status_message": "The audit window contains no legitimate transactions.",
+      "repeat_fp_entity_count": null,
+      "repeat_fp_proportion": null,
+      "warnings": []
+    },
+    "E5_PRODUCTION_FALLBACK": {
+      "audit_transaction_count": 75,
+      "blocking_conditions": [],
+      "budget_k": 1,
+      "classification_metrics_estimable": true,
+      "eligible_entity_count": 3,
+      "entity_count_exposure_1": 0,
+      "entity_count_exposure_20_plus": 1,
+      "entity_count_exposure_2_to_4": 0,
+      "entity_count_exposure_5_to_19": 3,
+      "entity_count_total": 4,
+      "fallback_description": "production_residual_fallback_levels_2_3",
+      "fallback_used": true,
+      "final_K_s": {
+        "L1:calendar_day,six_hour_block,amount_bin::2026-03-04|0|0": 1,
+        "L2:calendar_day,six_hour_block::2026-03-04|1": 0,
+        "L3:calendar_day::2026-03-04": 0
+      },
+      "final_conditioning_structure": [
+        {
+          "K_s": 1,
+          "fallback_level": 1,
+          "final_stratum_id": "L1:calendar_day,six_hour_block,amount_bin::2026-03-04|0|0",
+          "transaction_count": 20
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 2,
+          "final_stratum_id": "L2:calendar_day,six_hour_block::2026-03-04|1",
+          "transaction_count": 20
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-04",
+          "transaction_count": 5
+        }
+      ],
+      "final_stratum_count": 3,
+      "fixture_id": "E5_PRODUCTION_FALLBACK",
+      "fraud_transaction_count": 30,
+      "full_pipeline_estimable": true,
+      "legitimate_transaction_count": 45,
+      "maximum_exposure": 27,
+      "median_exposure": 6.5,
+      "minimum_exposure": 5,
+      "model_scores_available": true,
+      "persistence_estimable": true,
+      "pipeline_component_status": {
+        "audit_window": "AVAILABLE",
+        "fixed_budget": "VALID",
+        "model_fitting": "NOT_EVALUATED_SUPPLIED_SCORES_PREFLIGHT",
+        "model_scores": "AVAILABLE_SUPPLIED",
+        "persistence": "ESTIMABLE",
+        "pr_auc": "ESTIMABLE",
+        "roc_auc": "ESTIMABLE",
+        "stratification": "VALID"
+      },
+      "preferred_conditioning_structure": [
+        [
+          "calendar_day",
+          "six_hour_block",
+          "amount_bin"
+        ],
+        [
+          "calendar_day",
+          "six_hour_block"
+        ],
+        [
+          "calendar_day"
+        ]
+      ],
+      "primary_status_code": "OK",
+      "primary_status_message": "Persistence and the supplied-score empirical evaluation pipeline are estimable.",
+      "repeat_fp_entity_count": 0,
+      "repeat_fp_proportion": 0.0,
+      "warnings": []
+    },
+    "E6_UNRESOLVABLE_STRATIFICATION": {
+      "finding": "NO_UNRESOLVABLE_PRODUCTION_STRATIFICATION_CASE_IDENTIFIED",
+      "fixture_id": "E6_UNRESOLVABLE_STRATIFICATION",
+      "primary_status_code": "NO_UNRESOLVABLE_PRODUCTION_STRATIFICATION_CASE_IDENTIFIED",
+      "production_reason": "With the frozen hierarchy and required context fields present, production build_context_strata accepts every residual row at the final calendar-day level."
+    },
+    "E7_SINGLE_CLASS_AUDIT": {
+      "audit_transaction_count": 100,
+      "blocking_conditions": [
+        "CLASSIFICATION_METRICS_REQUIRE_BOTH_OUTCOME_CLASSES"
+      ],
+      "budget_k": 2,
+      "classification_metrics_estimable": false,
+      "eligible_entity_count": 2,
+      "entity_count_exposure_1": 70,
+      "entity_count_exposure_20_plus": 1,
+      "entity_count_exposure_2_to_4": 0,
+      "entity_count_exposure_5_to_19": 2,
+      "entity_count_total": 73,
+      "fallback_description": "production_residual_fallback_levels_3",
+      "fallback_used": true,
+      "final_K_s": {
+        "L1:calendar_day,six_hour_block,amount_bin::2026-03-04|2|0": 2,
+        "L3:calendar_day::2026-02-02": 0,
+        "L3:calendar_day::2026-02-03": 0,
+        "L3:calendar_day::2026-02-04": 0,
+        "L3:calendar_day::2026-02-05": 0,
+        "L3:calendar_day::2026-02-06": 0,
+        "L3:calendar_day::2026-02-07": 0,
+        "L3:calendar_day::2026-02-08": 0,
+        "L3:calendar_day::2026-02-09": 0,
+        "L3:calendar_day::2026-02-10": 0,
+        "L3:calendar_day::2026-02-11": 0,
+        "L3:calendar_day::2026-02-12": 0,
+        "L3:calendar_day::2026-02-13": 0,
+        "L3:calendar_day::2026-02-14": 0,
+        "L3:calendar_day::2026-02-15": 0,
+        "L3:calendar_day::2026-02-16": 0,
+        "L3:calendar_day::2026-02-17": 0,
+        "L3:calendar_day::2026-02-18": 0,
+        "L3:calendar_day::2026-02-19": 0,
+        "L3:calendar_day::2026-02-20": 0,
+        "L3:calendar_day::2026-02-21": 0,
+        "L3:calendar_day::2026-02-22": 0,
+        "L3:calendar_day::2026-02-23": 0,
+        "L3:calendar_day::2026-02-24": 0,
+        "L3:calendar_day::2026-02-25": 0,
+        "L3:calendar_day::2026-02-26": 0,
+        "L3:calendar_day::2026-02-27": 0,
+        "L3:calendar_day::2026-02-28": 0,
+        "L3:calendar_day::2026-03-01": 0,
+        "L3:calendar_day::2026-03-02": 0,
+        "L3:calendar_day::2026-03-03": 0
+      },
+      "final_conditioning_structure": [
+        {
+          "K_s": 2,
+          "fallback_level": 1,
+          "final_stratum_id": "L1:calendar_day,six_hour_block,amount_bin::2026-03-04|2|0",
+          "transaction_count": 70
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-02",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-03",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-04",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-05",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-06",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-07",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-08",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-09",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-10",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-11",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-12",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-13",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-14",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-15",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-16",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-17",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-18",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-19",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-20",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-21",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-22",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-23",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-24",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-25",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-26",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-27",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-28",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-01",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-02",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-03-03",
+          "transaction_count": 1
+        }
+      ],
+      "final_stratum_count": 31,
+      "fixture_id": "E7_SINGLE_CLASS_AUDIT",
+      "fraud_transaction_count": 0,
+      "full_pipeline_estimable": false,
+      "legitimate_transaction_count": 100,
+      "maximum_exposure": 20,
+      "median_exposure": 1.0,
+      "minimum_exposure": 1,
+      "model_scores_available": true,
+      "persistence_estimable": true,
+      "pipeline_component_status": {
+        "audit_window": "AVAILABLE",
+        "fixed_budget": "VALID",
+        "model_fitting": "NOT_EVALUATED_SUPPLIED_SCORES_PREFLIGHT",
+        "model_scores": "AVAILABLE_SUPPLIED",
+        "persistence": "ESTIMABLE",
+        "pr_auc": "NOT_ESTIMABLE_SINGLE_CLASS",
+        "roc_auc": "NOT_ESTIMABLE_SINGLE_CLASS",
+        "stratification": "VALID"
+      },
+      "preferred_conditioning_structure": [
+        [
+          "calendar_day",
+          "six_hour_block",
+          "amount_bin"
+        ],
+        [
+          "calendar_day",
+          "six_hour_block"
+        ],
+        [
+          "calendar_day"
+        ]
+      ],
+      "primary_status_code": "PERSISTENCE_ESTIMABLE_CLASSIFICATION_METRICS_NOT_ESTIMABLE",
+      "primary_status_message": "The persistence quantity is estimable from legitimate transactions and supplied scores, but the frozen ROC-AUC/PR-AUC evaluation requires both audit outcome classes.",
+      "production_full_pipeline_probe": {
+        "completed": false,
+        "exception_type": "ConfigurationError",
+        "message": "Audit discrimination metrics require both outcome classes"
+      },
+      "repeat_fp_entity_count": 1,
+      "repeat_fp_proportion": 0.5,
+      "warnings": []
+    },
+    "E8_ZERO_BUDGET": {
+      "audit_transaction_count": 31,
+      "blocking_conditions": [],
+      "budget_k": 0,
+      "classification_metrics_estimable": true,
+      "eligible_entity_count": 1,
+      "entity_count_exposure_1": 19,
+      "entity_count_exposure_20_plus": 0,
+      "entity_count_exposure_2_to_4": 0,
+      "entity_count_exposure_5_to_19": 1,
+      "entity_count_total": 20,
+      "fallback_description": "production_residual_fallback_levels_3",
+      "fallback_used": true,
+      "final_K_s": {
+        "L3:calendar_day::2026-02-02": 0,
+        "L3:calendar_day::2026-02-03": 0,
+        "L3:calendar_day::2026-02-04": 0,
+        "L3:calendar_day::2026-02-05": 0,
+        "L3:calendar_day::2026-02-06": 0,
+        "L3:calendar_day::2026-02-07": 0,
+        "L3:calendar_day::2026-02-08": 0,
+        "L3:calendar_day::2026-02-09": 0,
+        "L3:calendar_day::2026-02-10": 0,
+        "L3:calendar_day::2026-02-11": 0,
+        "L3:calendar_day::2026-02-12": 0,
+        "L3:calendar_day::2026-02-13": 0,
+        "L3:calendar_day::2026-02-14": 0,
+        "L3:calendar_day::2026-02-15": 0,
+        "L3:calendar_day::2026-02-16": 0,
+        "L3:calendar_day::2026-02-17": 0,
+        "L3:calendar_day::2026-02-18": 0,
+        "L3:calendar_day::2026-02-19": 0,
+        "L3:calendar_day::2026-02-20": 0,
+        "L3:calendar_day::2026-02-21": 0,
+        "L3:calendar_day::2026-02-22": 0,
+        "L3:calendar_day::2026-02-23": 0,
+        "L3:calendar_day::2026-02-24": 0,
+        "L3:calendar_day::2026-02-25": 0
+      },
+      "final_conditioning_structure": [
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-02",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-03",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-04",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-05",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-06",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-07",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-08",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-09",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-10",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-11",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-12",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-13",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-14",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-15",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-16",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-17",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-18",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-19",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-20",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-21",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-22",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-23",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-24",
+          "transaction_count": 1
+        },
+        {
+          "K_s": 0,
+          "fallback_level": 3,
+          "final_stratum_id": "L3:calendar_day::2026-02-25",
+          "transaction_count": 1
+        }
+      ],
+      "final_stratum_count": 24,
+      "fixture_id": "E8_ZERO_BUDGET",
+      "fraud_transaction_count": 7,
+      "full_pipeline_estimable": true,
+      "k_zero_semantics": {
+        "frozen_implementation_behavior": "STRUCTURAL_ZERO_PERSISTENCE_ESTIMABLE",
+        "frozen_implementation_budget_k": 0,
+        "implementation_and_written_method_agree": true,
+        "written_method_behavior": "EXACT_ZERO_FLAG_BUDGET_WITH_ELIGIBLE_DENOMINATOR",
+        "written_method_budget_k": 0,
+        "written_method_evidence": "Pre-outcome v4 defines K=floor(0.02*N_legitimate+0.5) with no positive-K override; v3 defines repeat-FP proportion among eligible entities at that exact budget."
+      },
+      "legitimate_transaction_count": 24,
+      "maximum_exposure": 5,
+      "median_exposure": 1.0,
+      "minimum_exposure": 1,
+      "model_scores_available": true,
+      "persistence_estimable": true,
+      "pipeline_component_status": {
+        "audit_window": "AVAILABLE",
+        "fixed_budget": "VALID",
+        "model_fitting": "NOT_EVALUATED_SUPPLIED_SCORES_PREFLIGHT",
+        "model_scores": "AVAILABLE_SUPPLIED",
+        "persistence": "ESTIMABLE",
+        "pr_auc": "ESTIMABLE",
+        "roc_auc": "ESTIMABLE",
+        "stratification": "VALID"
+      },
+      "preferred_conditioning_structure": [
+        [
+          "calendar_day",
+          "six_hour_block",
+          "amount_bin"
+        ],
+        [
+          "calendar_day",
+          "six_hour_block"
+        ],
+        [
+          "calendar_day"
+        ]
+      ],
+      "primary_status_code": "OK",
+      "primary_status_message": "Persistence and the supplied-score empirical evaluation pipeline are estimable.",
+      "repeat_fp_entity_count": 0,
+      "repeat_fp_proportion": 0.0,
+      "warnings": [
+        "ZERO_BUDGET_STRUCTURAL_ZERO_PERSISTENCE",
+        "OBSERVED_EXPECTED_RATIO_UNDEFINED_ZERO_OVER_ZERO"
+      ]
+    }
+  },
+  "post_confirmatory_method_validation_infrastructure": true,
+  "production_functions_reused": [
+    "make_temporal_split",
+    "canonical_binary_label",
+    "exact_budget_k",
+    "select_exact_legitimate_fraction",
+    "compute_repeat_fp_by_entity",
+    "fit_training_amount_bins",
+    "confirmation._context_frame",
+    "primary_context_hierarchy",
+    "confirmation._persistence_for_population",
+    "confirmation.evaluate_model_scores",
+    "sklearn.metrics.average_precision_score",
+    "sklearn.metrics.roc_auc_score"
+  ],
+  "purpose": "preflight_and_non_estimability_validation",
+  "stage": "E",
+  "unimplemented_later_stages": [
+    "N",
+    "H",
+    "C",
+    "RQ2-resolution"
+  ],
+  "validation_checks": {
+    "E1_no_eligible_not_zero": true,
+    "E2_estimable_zero": true,
+    "E3_empty_explicit": true,
+    "E4_no_legitimate_explicit": true,
+    "E5_production_fallback_recorded": true,
+    "E6_no_genuine_case_fabricated": true,
+    "E7_estimability_distinction_verified": true,
+    "E8_implementation_and_written_method_agree": true
+  },
+  "validation_status": "PASS"
+}
