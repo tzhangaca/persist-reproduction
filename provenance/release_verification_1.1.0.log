@@ -1,0 +1,49 @@
+== pinned primary env (Python 3.10.19, numpy 2.2.5, pandas 2.3.3, scipy 1.15.3, scikit-learn 1.7.2, lightgbm 4.6.0)
+$ python repro/check_package.py
+{
+  "status": "PASS",
+  "listed_files": 288,
+  "missing": [],
+  "extra": [],
+  "hash_errors": []
+$ bash repro/smoke_test.sh
+== 1/4 identity
+IDENTITY_VERIFIED
+== 2/4 known-answer test
+  "status": "KNOWN_ANSWER_PASS",
+== 3/4 frozen program on synthetic fixture
+  "status": "PASS_SYNTHETIC_ONLY",
+  "total_fitted_model_runs": 28,
+== 4/4 comparison self-check
+ "verdict": "REPRODUCED_BITWISE",
+SMOKE_TEST_PASS
+$ bash repro/run_frozen_tests.sh
+90 passed, 3 deselected in 14.10s
+$ PYTHONPATH=frozen_repo/src:. python -m pytest -q simulation_validation/tests
+28 passed in 10.76s
+== envC: Python 3.12.13 numpy 2.3.5 pandas 2.2.3 scipy 1.17.0 scikit-learn 1.8.0
+$ python -B repro/check_exploratory.py
+PASS: 108-allocation and histogram fixtures, CLI validation, seven archived table/matrix/policy comparisons and 36 saved score-tail rows, synthetic example, unchanged aggregate files. Full data/score replay not run.
+$ python -B repro/verify_rq2_exact.py
+exit 0
+$ python -B extensions/exploratory_audit/code/verify_v26_replay.py
+metrics.csv 48 PASS
+reference.csv 96 PASS
+span.csv 6 PASS
+lag.csv 360 PASS
+account_precision.csv 12 PASS
+Sensitivity grid and five-bin historical agreement PASS
+== envB: Python 3.13.11 numpy 2.6.0 pandas 3.1.2 scipy 1.18.1 scikit-learn 1.10.0
+$ python -B repro/check_exploratory.py
+PASS: 108-allocation and histogram fixtures, CLI validation, seven archived table/matrix/policy comparisons and 36 saved score-tail rows, synthetic example, unchanged aggregate files. Full data/score replay not run.
+$ python -B repro/verify_rq2_exact.py
+exit 0
+$ python -B extensions/exploratory_audit/code/verify_v26_replay.py
+metrics.csv 48 PASS
+reference.csv 96 PASS
+span.csv 6 PASS
+lag.csv 360 PASS
+account_precision.csv 12 PASS
+Sensitivity grid and five-bin historical agreement PASS
+$ python repro/check_package.py (after all runs)
+  "status": "PASS",

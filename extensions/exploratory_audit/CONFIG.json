@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-27",
+  "python": "3.12.16",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "lightgbm_replay": "work/pylib 4.6.0",
+  "fdh_seeds": [
+    101,
+    202,
+    303,
+    20260916
+  ],
+  "audit_rows": 297377,
+  "validation_rows": 296760,
+  "budgets_percent": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "training_amount_bins": [
+    5,
+    50
+  ],
+  "time_band_days": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      14,
+      30
+    ]
+  ],
+  "toy_cases": 108,
+  "monte_carlo_draws": 499,
+  "numba": "unavailable; archived evaluation used undecorated Python"
+}

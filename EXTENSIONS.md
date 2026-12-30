@@ -1,6 +1,6 @@
 # Supplementary workflows
 
-Commands are run from the package directory. Use new output directories for generated results.
+Commands are run from the package directory. Use new output directories for generated results. The table distinguishes entry points from full standalone reproductions: some historical workflows require additional inputs or the original research checkout. For the exploratory analyses that can be checked without external data, start with the [root quick start](README.md#quick-start-check-the-included-results).
 
 | Analysis | Entry points and requirements |
 |---|---|
@@ -23,3 +23,8 @@ A/E/N0 and the adapter tests were exercised during the release review. The full 
 - [Mendeley dataset, version 2](https://doi.org/10.17632/ktbthg777x.2)
 
 Obtain the upstream files from their respective sources. No upstream generator code or raw datasets are bundled.
+
+
+## V1.1.0 exploratory audit
+
+See extensions/exploratory_audit/README.md for account baselines, concentration, lag diagnostics, archived simulation summaries and the explicit-input FDH replay. This addition does not modify the preregistered workflow.

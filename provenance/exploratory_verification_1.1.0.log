@@ -1,0 +1,34 @@
+PASS: 108 exact allocations; same-day and lag expectation; exact P0/P1; cross-day rejection; empty budget; matched trade-off T4=5 vs 4; timing identity; explicit AFPR undefined; policy delay.
+PASS: optional score AUC/AP; flag-only missing scores; zero denominator; insufficient account queue; 92-calendar-date rejection; duplicate/missing keys; nonbinary flags.
+3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ] Linux-6.18.64-x86_64-with-glibc2.41 2.3.5 2.2.3 1.17.0
+same low summaries, different T4 (np.int64(5), (2, 6, 7)) 4 (3, 4, 8)
+fixture 3375 [1.61777778e-01 7.77481481e-01 1.16888889e+00 6.99259259e-01
+ 1.76296296e-01 1.60000000e-02 2.96296296e-04 0.00000000e+00] 3.555555555555555
+{'model': 'LogisticRegression', 'observed_U2': '96', 'context_expected': '91.5218055696624', 'within_expected': '102.51891252427541', 'allocation_pp': 1.7539245541647532, 'pairs': '452', 'expected_pairs': '306.10646284999217', 'pair_ratio': 1.4766104439340215}
+{'model': 'LGBM-Base', 'observed_U2': '90', 'context_expected': '88.97975597056364', 'within_expected': '93.98995521103693', 'allocation_pp': 0.7990748389909543, 'pairs': '325', 'expected_pairs': '238.1909029888797', 'pair_ratio': 1.3644517734381028}
+{'point': 'retro_legit_2', 'diagnostic': 'context_excess', 'n': 12, 'min': 0.7528748552546954, 'max': 2.7385404245580953, 'positive': 12}
+{'point': 'retro_legit_2', 'diagnostic': 'within_excess', 'n': 12, 'min': 0.3035032860917161, 'max': 1.9856055235620589, 'positive': 12}
+{'point': 'retro_legit_2', 'diagnostic': 'within_pair_ratio', 'n': 12, 'min': 1.2939581557171695, 'max': 1.7682201139296942, 'positive': 12}
+{'point': 'daily5', 'diagnostic': 'context_excess', 'n': 12, 'min': -0.8200303443499396, 'max': 0.714225586975693, 'positive': 10}
+{'point': 'daily5', 'diagnostic': 'within_excess', 'n': 12, 'min': -1.7456679007873996, 'max': -0.14736160788667635, 'positive': 0}
+{'point': 'daily5', 'diagnostic': 'within_pair_ratio', 'n': 12, 'min': 1.0660130514897808, 'max': 1.4766104439340215, 'positive': 12}
+PASS: archived aggregate arithmetic and table source checks; no event-level replay or inference.
+Aggregate output. Attempt-level units; no inferred retry merging. Labels and entity keys are caller-supplied. Lag bands stop at 30 days. Blank ratios mean undefined or score unavailable. Sparse aggregates stay private.
+usage: replay_fdh.py [-h] --data DATA --scores SCORES --output OUTPUT
+                     [--allow-regenerated-scores]
+
+Recompute exploratory FDH metrics from the exact generator CSV and score
+checkpoints. This entry point uses the historical comparison algorithm
+unchanged. It accepts explicit inputs, checks identity, and writes only to a
+new output directory.
+
+options:
+  -h, --help            show this help message and exit
+  --data DATA
+  --scores SCORES
+  --output OUTPUT
+  --allow-regenerated-scores
+                        Accept newly fitted score artifacts, record
+                        differences; do not treat as identical historical
+                        inputs.
+PASS: 108-allocation and histogram fixtures, CLI validation, seven archived table/matrix/policy comparisons and 36 saved score-tail rows, synthetic example, unchanged aggregate files. Full data/score replay not run.

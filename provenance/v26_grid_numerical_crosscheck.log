@@ -1,0 +1,56 @@
+frozen kernel rerun: 240 rows matched; integer columns identical: True
+   expected_U2            max |diff| = 5.231e-10   max rel = 3.390e-11
+   excess_U2_pp           max |diff| = 8.342e-11   max rel = 2.893e-10
+   expected_pairs         max |diff| = 0.000e+00   max rel = 0.000e+00
+   pair_ratio             max |diff| = 0.000e+00   max rel = 0.000e+00
+   movable_flag_fraction  max |diff| = 0.000e+00   max rel = 0.000e+00
+corrected 0.2.0 kernel: 240 rows matched; integer columns identical: True
+   expected_U2            max |diff| = 3.941e-09   max rel = 2.549e-10
+   excess_U2_pp           max |diff| = 6.285e-10   max rel = 1.223e-09
+   expected_pairs         max |diff| = 5.684e-14   max rel = 2.660e-16
+   pair_ratio             max |diff| = 8.882e-16   max rel = 4.139e-16
+   movable_flag_fraction  max |diff| = 0.000e+00   max rel = 0.000e+00
+
+manuscript-reported values recomputed: 42; changed at published precision: 0
+   S12 daily5 1 bins ratio                       archived 1.24-3.57              corrected 1.24-3.57
+   S12 daily5 1 bins mobility                    archived 1.00-1.00              corrected 1.00-1.00
+   S12 retro_legit_2 1 bins ratio                archived 1.78-4.46              corrected 1.78-4.46
+   S12 retro_legit_2 1 bins mobility             archived 1.00-1.00              corrected 1.00-1.00
+   S12 daily5 5 bins ratio                       archived 1.07-1.48              corrected 1.07-1.48
+   S12 daily5 5 bins mobility                    archived 1.00-1.00              corrected 1.00-1.00
+   S12 retro_legit_2 5 bins ratio                archived 1.29-1.77              corrected 1.29-1.77
+   S12 retro_legit_2 5 bins mobility             archived 1.00-1.00              corrected 1.00-1.00
+   S12 daily5 10 bins ratio                      archived 1.01-1.24              corrected 1.01-1.24
+   S12 daily5 10 bins mobility                   archived 0.94-0.99              corrected 0.94-0.99
+   S12 retro_legit_2 10 bins ratio               archived 1.15-1.38              corrected 1.15-1.38
+   S12 retro_legit_2 10 bins mobility            archived 0.98-0.99              corrected 0.98-0.99
+   S12 daily5 20 bins ratio                      archived 0.97-1.07              corrected 0.97-1.07
+   S12 daily5 20 bins mobility                   archived 0.29-0.91              corrected 0.29-0.91
+   S12 retro_legit_2 20 bins ratio               archived 0.98-1.22              corrected 0.98-1.22
+   S12 retro_legit_2 20 bins mobility            archived 0.87-0.94              corrected 0.87-0.94
+   S12 daily5 50 bins ratio                      archived 0.96-1.06              corrected 0.96-1.06
+   S12 daily5 50 bins mobility                   archived 0.09-0.61              corrected 0.09-0.61
+   S12 retro_legit_2 50 bins ratio               archived 1.02-1.24              corrected 1.02-1.24
+   S12 retro_legit_2 50 bins mobility            archived 0.07-0.60              corrected 0.07-0.60
+   20-bin daily ctx-only ratio                   archived 0.97-1.13              corrected 0.97-1.13
+   20-bin daily ctx-only mobility                archived 0.96-1.00              corrected 0.96-1.00
+   within excess pp daily5 5 bins                archived -1.75--0.15 all<0      corrected -1.75--0.15 all<0
+   within excess pp daily5 20 bins               archived -1.81-0.53             corrected -1.81-0.53
+   within excess pp retro_legit_2 20 bins        archived 0.06-0.99 all>0        corrected 0.06-0.99 all>0
+   within excess pp retro_legit_2 50 bins        archived -0.03-0.40             corrected -0.03-0.40
+   LR 5-bin within ratio (Table, abstract)       archived 1.48                   corrected 1.48
+   LR 5-bin within excess pp                     archived -1.040                 corrected -1.040
+   LR 5-bin context excess pp                    archived 0.714                  corrected 0.714
+   LR 5-bin within expected U2                   archived 102.519                corrected 102.519
+   LR 5-bin within expected pairs                archived 306.106                corrected 306.106
+   LR 20-bin within ratio                        archived 0.99                   corrected 0.99
+   LR 20-bin ctx-only ratio                      archived 1.01                   corrected 1.01
+   LR 20-bin within mobility %                   archived 29                     corrected 29
+   LGBM 5-bin within ratio (Table, abstract)     archived 1.36                   corrected 1.36
+   LGBM 5-bin within excess pp                   archived -0.636                 corrected -0.636
+   LGBM 5-bin context excess pp                  archived 0.163                  corrected 0.163
+   LGBM 5-bin within expected U2                 archived 93.990                 corrected 93.990
+   LGBM 5-bin within expected pairs              archived 238.191                corrected 238.191
+   LGBM 20-bin within ratio                      archived 1.07                   corrected 1.07
+   LGBM 20-bin ctx-only ratio                    archived 1.01                   corrected 1.01
+   LGBM 20-bin within mobility %                 archived 75                     corrected 75

@@ -1,0 +1,7 @@
+dataset,model,scope,span_ge7,span_ge14
+FDH,LogisticRegression,whole,1425,1292
+FDH,LogisticRegression,clean,952,846
+FDH,RandomForest,whole,2502,1950
+FDH,RandomForest,clean,1677,1296
+FDH,LGBM-Base,whole,1585,1355
+FDH,LGBM-Base,clean,1059,873

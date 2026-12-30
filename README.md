@@ -1,33 +1,72 @@
 # PERSIST reproduction package
 
-Version 1.0.0
+Version 1.1.0 · 2026-12-29
 
-This repository accompanies Exposure-Adjusted Auditing of Repeated False Positives in Payment Fraud Detection: PERSIST. It includes the FDH model-training and evaluation workflow, supplementary analysis code, aggregate results and scripts for regenerating the paper's figures and selected tables.
+This package accompanies *Exposure-Adjusted Auditing of Repeated False Positives in Payment Fraud Detection: PERSIST*. It contains the original model-training and evaluation workflow, supplementary analysis code, aggregate results, and scripts for regenerating the paper's figures and selected tables.
 
-## Installation
+If you want to audit repeated false positives using your own labeled transactions and existing screening decisions, use the independent [fp-persistence-audit Python package](https://pypi.org/project/fp-persistence-audit/0.2.0/) (version DOI: [10.5281/zenodo.25773631](https://doi.org/10.5281/zenodo.25773631)). This reproduction package is for checking and rerunning the study.
 
-The FDH study uses Python 3.10.19. From the extracted package directory, verify the files and create the environment:
+## Quick start: check the included results
+
+Unzip the archive, open a terminal in the `PERSIST_Reproduction_Package` directory, and run:
 
 ```bash
 python -B repro/check_package.py
+```
+
+The expected status is `PASS`. No external data or scientific dependencies are needed for this check.
+
+To verify selected archived analyses and try the included artificial example, install Python 3.12 (the tested environment uses 3.12.16) and create a separate environment:
+
+```bash
+python3.12 -m venv ../persist-exploratory-env
+source ../persist-exploratory-env/bin/activate
+python -m pip install -r extensions/exploratory_audit/requirements.txt
+python -B repro/check_exploratory.py
+python -B extensions/exploratory_audit/code/verify_v26_replay.py
+```
+
+These commands check synthetic fixtures and reconstruct or compare selected archived tables. They do not retrain models or rerun the original event-level study. The commands in this guide use Bash on macOS/Linux.
+
+## Choose a reproduction workflow
+
+| Goal | Environment and inputs | Where to start |
+|---|---|---|
+| Check archived exploratory analyses | Python 3.12; bundled aggregates and fixtures | Quick start above |
+| Run the primary workflow on a synthetic fixture | Pinned Python 3.10.19; no original dataset | Installation below |
+| Rerun the primary FDH experiments | Pinned Python 3.10.19; original generated FDH CSV | FDH study |
+| Redraw figures and selected tables | Primary environment and optional plotting dependencies | Figures and tables |
+| Rerun exploratory and external-dataset analyses | Separate exploratory environment and required original inputs | [Supplementary workflows](EXTENSIONS.md) |
+
+Raw datasets, fitted models and per-event score checkpoints are not distributed with this package. The FDH generator can recreate the required primary data; other inputs need to be obtained or regenerated as described in the relevant guides. A rerun with newly fitted scores is not the same as a replay of the original historical scores.
+
+## Install and test the primary workflow
+
+The primary FDH study uses Python 3.10.19. Exit the exploratory virtual environment first if you activated it (`deactivate`). From the extracted package directory, using Conda:
+
+```bash
 cd environment
 conda env create -f environment.yml
 conda activate fp_persistence_repro
 cd ..
-python -m pip install -r environment/requirements-figures.txt
 ```
 
-The last command is needed only for figures. An existing Python 3.10.19 environment can install `environment/requirements-lock.txt` instead of creating a Conda environment. The original run used macOS arm64; a new installation on another system may produce small numerical differences.
+If you already have Python 3.10.19, you can instead install `environment/requirements-lock.txt` in a separate environment. The original run used macOS arm64; other platforms and numerical-library builds may produce small differences.
+
+Run the smoke test:
 
 ```bash
 export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-python -B repro/verify_identity.py
-bash repro/run_frozen_tests.sh python
-python -B repro/known_answer_test.py
-python -B tools/run_frozen_synthetic_demo.py
+bash repro/smoke_test.sh python
 ```
 
-The demo runs the training and evaluation workflow on 800 constructed events. It checks the implementation, not the paper's numerical results. Three historical tests require the original Git history or registration document and are excluded by the frozen-test wrapper.
+The expected last line is `SMOKE_TEST_PASS`. The test exercises the training and evaluation workflow on 800 artificial events (28 model fits), checks a known-answer statistic and compares the bundled expected results against themselves. It does not produce the paper's empirical results. To run the frozen unit tests separately:
+
+```bash
+bash repro/run_frozen_tests.sh python
+```
+
+Three historical tests require the original Git history or registration document and are excluded by the wrapper. Keep the primary and exploratory environments separate.
 
 ## FDH study
 
@@ -60,7 +99,10 @@ The author reran the study on November 25, 2026 with the original data and pinne
 
 ## Figures and tables
 
+Activate the primary environment and install the optional figure dependencies:
+
 ```bash
+python -m pip install -r environment/requirements-figures.txt
 python -B repro/verify_rq2_exact.py
 bash repro/regenerate_manuscript_outputs.sh python
 ```
@@ -70,6 +112,24 @@ The scripts redraw Figures A–E and regenerate selected FDH and robustness tabl
 ## Supplementary analyses
 
 `EXTENSIONS.md` lists the entry points and data requirements for simulations, external datasets and seed sensitivity. These components include historical source and aggregate results; several need additional inputs or the original research checkout for a full rerun. The dated protocols and `frozen_repo/README.md` describe their historical state and are retained unchanged.
+
+## Package contents
+
+| Directory or file | Contents |
+|---|---|
+| `environment/` | Pinned primary runtime and optional figure dependencies |
+| `repro/`, `tools/` | Verification and reproduction entry points |
+| `frozen_repo/`, `configs/` | Original research code and configuration |
+| `expected/`, `aggregate_results/` | Recorded results for comparisons and figures |
+| `manuscript_outputs/` | Figure scripts, source data and selected tables |
+| `extensions/`, `simulation_validation/` | Supplementary analyses and validation |
+| `VERIFICATION.md`, `VERIFICATION_1.1.0.md`, `provenance/` | Dated verification records and historical checksums |
+
+Generated outputs should be written outside the extracted package so that its integrity manifest remains valid.
+
+## Version history
+
+Version 1.1.0 adds the exploratory account-level, exposure, concentration and lag analyses, the amount-partition sensitivity grid, aggregate results and explicit-input FDH replay. The primary workflow, frozen source, original expected results and historical verification are unchanged. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 ## Citation and license
 

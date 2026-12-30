@@ -1,0 +1,66 @@
+{
+  "fdh_sha256": "4f04feb3195e896df50f5047020dfbc54592345ed3bf4f064f2e9d6ca2e6153e",
+  "scores": [
+    {
+      "artifact": "LogisticRegression__101.npz",
+      "sha256": "74cd12088c2d7e2fdb3c61bb0ddc23216b9487a6fd184a254f3c9ee5e59129af",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "LogisticRegression__202.npz",
+      "sha256": "962600554d0805f293b52aa40cd03b67c181025a8f94aeeeef12acb057984cdc",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "LogisticRegression__303.npz",
+      "sha256": "0af192678b0ffbfc9fc2db32f4e50176cdc7bc7e820d203f2174cd05384ba124",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "LogisticRegression__20260916.npz",
+      "sha256": "d34d3f63faecdc80d8e0ef27fadb723b320c877cea0d5104217745cc5a20ef8d",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "RandomForest__101.npz",
+      "sha256": "82c6860c8d9aec668f79e2332302715cbf02f40b39ec4d3a41b2727f3d4caea6",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "RandomForest__202.npz",
+      "sha256": "c7dcb47288fe05a54c617fab801c38c783112128abb20f3d2e976375051b7e74",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "RandomForest__303.npz",
+      "sha256": "ec17ac6b3edebe834fe7d4c6f202b3ba993dcb2ae04f772f305fb9a9f15e81c7",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "RandomForest__20260916.npz",
+      "sha256": "6a5ad5fefca6b11548aecc96cc83eefceb488b490fe646606aaf40d7e53adb3f",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "LGBM-Base__101.npz",
+      "sha256": "c3c185a31920a34b51d80641af936cddc1949f51fc11e293a20cf1137336b821",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "LGBM-Base__202.npz",
+      "sha256": "392f791428804ac0d064c9c85cb4e97a7ec4cbe716c1b2b78029fe738607147a",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "LGBM-Base__303.npz",
+      "sha256": "34dc8ef4cbe2b4bbcb801b4a92283e41c9a275f530e0c3d9b7a57b086533e76f",
+      "matches_archived_file": true
+    },
+    {
+      "artifact": "LGBM-Base__20260916.npz",
+      "sha256": "2959de91bce98a66fcaac8c2b6d98569f14eefa27249cf2877071b39684aa12b",
+      "matches_archived_file": true
+    }
+  ],
+  "all_historical_hashes_match": true
+}
